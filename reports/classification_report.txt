@@ -1,0 +1,18 @@
+NexTalk – Customer Support Intelligence
+Classification Report
+======================================================================
+
+                    precision    recall  f1-score   support
+
+     ACCOUNT_ISSUE       0.92      0.96      0.94        48
+    DELIVERY_ISSUE       0.81      0.92      0.86        50
+   GENERAL_INQUIRY       0.95      0.95      0.95        57
+ORDER_CANCELLATION       1.00      0.96      0.98        49
+      ORDER_STATUS       0.83      0.76      0.80        51
+     PAYMENT_ISSUE       0.94      0.94      0.94        47
+     PRODUCT_ISSUE       1.00      0.96      0.98        49
+    REFUND_REQUEST       0.98      0.96      0.97        47
+
+          accuracy                           0.92       398
+         macro avg       0.93      0.93      0.93       398
+      weighted avg       0.93      0.92      0.92       398

@@ -1,0 +1,1988 @@
+text,category
+I was not informed that there would be a split delivery.,DELIVERY_ISSUE
+I need to know why my bank shows the charge as a foreign transaction.,PAYMENT_ISSUE
+I received a product that is an older version than what was listed.,PRODUCT_ISSUE
+My order status was last updated six days ago and I need a fresh update.,ORDER_STATUS
+My account has been permanently banned but I never violated any rules.,ACCOUNT_ISSUE
+My check payment was mailed two weeks ago but is not reflected in my account.,PAYMENT_ISSUE
+My recent order history is completely missing from my account.,ACCOUNT_ISSUE
+I want to call off this order since the size availability has changed.,ORDER_CANCELLATION
+I need to know if I can redirect my parcel after it has already been dispatched.,DELIVERY_ISSUE
+What are the size guide options for clothing items?,GENERAL_INQUIRY
+I want to report that my delivery confirmation email had the wrong address.,DELIVERY_ISSUE
+The refund shows as pending in my bank but it has been ten days.,REFUND_REQUEST
+I need a refund for express shipping that was charged but standard was used.,REFUND_REQUEST
+I want to know if your platform is compliant with international data protection laws.,GENERAL_INQUIRY
+I forgot my password and cannot log in.,ACCOUNT_ISSUE
+My payment confirmation does not list the discount that was applied.,PAYMENT_ISSUE
+I want to report a product whose instruction manual has incorrect assembly steps.,PRODUCT_ISSUE
+I want to know why my account access was restricted.,ACCOUNT_ISSUE
+I want an update on the refund for the electronic device I sent back.,REFUND_REQUEST
+My order has been silent for four days with no movement.,ORDER_STATUS
+Can you explain your return policy?,GENERAL_INQUIRY
+My delivery driver did not carry the parcel to my floor.,DELIVERY_ISSUE
+I am being charged late fees but I paid on time.,PAYMENT_ISSUE
+I want to cancel this order because I am moving soon and do not want mail sent here.,ORDER_CANCELLATION
+My account shows two pending charges that I cannot identify.,ACCOUNT_ISSUE
+I want to know if I can transfer my account to a different email.,ACCOUNT_ISSUE
+I need a reimbursement for perishable goods that arrived ruined due to the late delivery.,DELIVERY_ISSUE
+I want to report a product that is missing safety certification markings.,PRODUCT_ISSUE
+I no longer wish to proceed with the purchase I made today.,ORDER_CANCELLATION
+I see a note saying delivery attempted but I was home all day.,ORDER_STATUS
+My financial situation changed and I need to cancel my recent order.,ORDER_CANCELLATION
+Could you check if there is a hold on my shipment?,ORDER_STATUS
+I need a refund because the description was entirely inaccurate.,REFUND_REQUEST
+I want to know if my account has been compromised.,ACCOUNT_ISSUE
+I want a re-delivery booked at no additional charge.,DELIVERY_ISSUE
+My order was confirmed at checkout but I cannot find it in my history.,ORDER_STATUS
+My package appears to have cleared customs but I see no delivery date.,ORDER_STATUS
+I need a formal investigation into a lost parcel.,DELIVERY_ISSUE
+The item was advertised as new but I found a previous owner's details inside.,PRODUCT_ISSUE
+Can I use multiple payment methods on a single order?,GENERAL_INQUIRY
+Please retract my order that was placed today.,ORDER_CANCELLATION
+I am getting a card declined message even though my card is active.,PAYMENT_ISSUE
+The order summary in my email shows a different address than my account.,ORDER_STATUS
+I want to know if there is any cashback programme for specific payment methods.,GENERAL_INQUIRY
+The seam on the product has already unraveled.,PRODUCT_ISSUE
+My delivery was delivered to a street that sounds like mine but is different.,DELIVERY_ISSUE
+I was told to collect from a depot but the depot has no record of my parcel.,DELIVERY_ISSUE
+Please cancel my order right now before it goes out for delivery.,ORDER_CANCELLATION
+I need help because I returned the wrong item by mistake and want to arrange a refund.,REFUND_REQUEST
+The packaging says one thing but the product inside is a different variant.,PRODUCT_ISSUE
+I need help because the payment page shows an invalid session error.,PAYMENT_ISSUE
+I see two transactions to your company in the same minute on my statement.,PAYMENT_ISSUE
+I need a live update on the status of my delivery.,ORDER_STATUS
+I want an approximate hour window for when my delivery will arrive today.,ORDER_STATUS
+I need to cancel an order because my bank flagged it.,ORDER_CANCELLATION
+I am locked out and cannot receive the recovery code because my number changed.,ACCOUNT_ISSUE
+I want to know the average response time for email support.,GENERAL_INQUIRY
+The product finish is uneven and shows brush marks.,PRODUCT_ISSUE
+I need a refund for delivery charges that were applied incorrectly.,REFUND_REQUEST
+My package sat at the local depot without any attempted delivery for a week.,DELIVERY_ISSUE
+My account shows no saved addresses even though I have added several.,ACCOUNT_ISSUE
+I want a refund for a product that failed immediately after the first use.,REFUND_REQUEST
+The product leaks at the seal even when stored upright.,PRODUCT_ISSUE
+I want to request a data export of everything stored in my account.,ACCOUNT_ISSUE
+I am requesting a refund for a product that was clearly second-hand.,REFUND_REQUEST
+Please explain your refund policy in detail.,REFUND_REQUEST
+My refund was rejected citing a policy I was never informed about.,REFUND_REQUEST
+My wallet credit shows zero even though my return was confirmed.,REFUND_REQUEST
+I want to terminate this order because the wrong variant was listed at checkout.,ORDER_CANCELLATION
+I want to know why my payment was partially refunded and partially retained.,PAYMENT_ISSUE
+How long does standard shipping take?,GENERAL_INQUIRY
+I ordered over the app but the status page keeps timing out.,ORDER_STATUS
+I want to restore a previous account that was accidentally deleted.,ACCOUNT_ISSUE
+I want to call back this order because the item is now available in a local store.,ORDER_CANCELLATION
+My package was scanned as delivered but the GPS coordinates are wrong.,DELIVERY_ISSUE
+I want to know if I can submit evidence to support my refund claim.,REFUND_REQUEST
+The device powers off every time I open the main application.,PRODUCT_ISSUE
+I want to know the status of a payment I made two hours ago.,PAYMENT_ISSUE
+My delivery of a large item came without an installation crew as promised.,DELIVERY_ISSUE
+I need to end my pending purchase because of a budget constraint.,ORDER_CANCELLATION
+The product tastes different from what was described in the listing.,PRODUCT_ISSUE
+I want to cancel and place a new order at a discounted price I just found.,ORDER_CANCELLATION
+I want to know why my recent payment shows an extra line item.,PAYMENT_ISSUE
+I need my order cancelled as a matter of urgency.,ORDER_CANCELLATION
+My refund claim was transferred between departments and no one has resolved it.,REFUND_REQUEST
+I want to know if there is a way to reset my entire account.,ACCOUNT_ISSUE
+My order keeps cycling between two statuses without progressing.,ORDER_STATUS
+Please find out why my order is delayed.,ORDER_STATUS
+I want to know what the return window is for sale items.,GENERAL_INQUIRY
+My package was transferred between three couriers and is now untraceable.,DELIVERY_ISSUE
+My delivery was split but I was only told about one part.,DELIVERY_ISSUE
+My device shows physical damage on arrival that was not present in the photos.,PRODUCT_ISSUE
+"The product finish flakes off when touched, which is unacceptable.",PRODUCT_ISSUE
+The item was listed as brand new but arrived with used marks.,PRODUCT_ISSUE
+I want to understand your policy on data portability.,GENERAL_INQUIRY
+Please prioritize my refund as it has been pending for 21 days.,REFUND_REQUEST
+My product's outer shell is delaminating from the inner structure.,PRODUCT_ISSUE
+I ordered the wrong type and need the order stopped.,ORDER_CANCELLATION
+My refund of the deposit has not been processed.,REFUND_REQUEST
+How do I know what size to order?,GENERAL_INQUIRY
+I want to report a product that emits sparks when plugged in.,PRODUCT_ISSUE
+I need to end this order because the item is available directly from the brand.,ORDER_CANCELLATION
+I ordered the wrong color and want to cancel before dispatch.,ORDER_CANCELLATION
+I want to know if there is a customer-visible account health score.,ACCOUNT_ISSUE
+I am trying to find out the current processing stage of my order.,ORDER_STATUS
+I received an expired product.,PRODUCT_ISSUE
+I want to know why I need to log in again after every purchase.,ACCOUNT_ISSUE
+I cannot update my account preferences after migrating to a new phone.,ACCOUNT_ISSUE
+I want to report that the item poses an environmental hazard.,PRODUCT_ISSUE
+Do you offer expedited support for high-value orders?,GENERAL_INQUIRY
+Do you ship internationally?,GENERAL_INQUIRY
+I want to know if the same product is priced differently across regions.,GENERAL_INQUIRY
+I want to report that the product handle broke on first lift.,PRODUCT_ISSUE
+I see an unauthorized charge on my statement.,PAYMENT_ISSUE
+I want to know why I cannot log in even after resetting my password.,ACCOUNT_ISSUE
+I need a refund because I was enrolled in a loyalty programme without consent.,REFUND_REQUEST
+Can I save my cart for a later date?,GENERAL_INQUIRY
+Can I buy a product as a corporate gift for employees?,GENERAL_INQUIRY
+Please send me a refund to my updated bank account.,REFUND_REQUEST
+My payment confirmation SMS never arrived.,PAYMENT_ISSUE
+I want to know why my account does not allow me to set delivery preferences.,ACCOUNT_ISSUE
+I need a refund for a product that caused property damage.,REFUND_REQUEST
+My bank rejected the payment three times even though the account has funds.,PAYMENT_ISSUE
+I want to know if I can freeze my account temporarily.,ACCOUNT_ISSUE
+The color fade on this product started within a week.,PRODUCT_ISSUE
+I want to cancel and use a different shipping address.,ORDER_CANCELLATION
+My express delivery took eight days instead of one.,DELIVERY_ISSUE
+My payment was flagged for review and I need to know what to do.,PAYMENT_ISSUE
+I need to verify that my recent payment was received by your company.,PAYMENT_ISSUE
+I spent an hour on hold trying to get a refund and I still have not received it.,REFUND_REQUEST
+I need a refund because the seller closed their account without fulfilling the order.,REFUND_REQUEST
+My payment page is not loading on any device.,PAYMENT_ISSUE
+My refund was partially processed but I am missing some amount.,REFUND_REQUEST
+My bank disputes team is asking for confirmation from your side about the refund.,REFUND_REQUEST
+I need a zero balance confirmation after all payments are settled.,PAYMENT_ISSUE
+The electronic device I received requires firmware that is no longer available.,PRODUCT_ISSUE
+I cannot see my saved items in my account.,ACCOUNT_ISSUE
+I need to know if there is a secondary authentication option besides SMS.,ACCOUNT_ISSUE
+Can I request a custom order?,GENERAL_INQUIRY
+I want to find out if my order was involved in a reported delay.,ORDER_STATUS
+I need to know if there is a way to intercept a misrouted delivery.,DELIVERY_ISSUE
+I am missing one item from a multi-item delivery.,DELIVERY_ISSUE
+I need to know the number of stops before my delivery.,ORDER_STATUS
+I need a refund because the order was processed twice by error.,REFUND_REQUEST
+I want to report that my account received a login from an unknown country.,ACCOUNT_ISSUE
+I need this order stopped because I realised it was a gift duplication.,ORDER_CANCELLATION
+My parcel arrived without the padding and the item is broken.,DELIVERY_ISSUE
+I need a detailed timeline of my order from placement to delivery.,ORDER_STATUS
+I cannot update my date of birth in my account settings.,ACCOUNT_ISSUE
+I want a written record of my refund request for my personal files.,REFUND_REQUEST
+The payment failed but the amount was deducted from my bank.,PAYMENT_ISSUE
+I want an immediate refund for items that never left the seller's warehouse.,REFUND_REQUEST
+I would like to file a formal complaint about a failed delivery.,DELIVERY_ISSUE
+My package was returned as undeliverable even though my address is correct.,DELIVERY_ISSUE
+I need to know if my order will reach me before my trip.,ORDER_STATUS
+How long does a refund take to process?,REFUND_REQUEST
+The tax amount shown at checkout differs from the amount I was charged.,PAYMENT_ISSUE
+I received a notification to collect from the post office but nothing was left for me.,DELIVERY_ISSUE
+My item is poorly calibrated out of the box.,PRODUCT_ISSUE
+The app that is supposed to work with this product crashes constantly.,PRODUCT_ISSUE
+I need to un-submit my order from earlier today.,ORDER_CANCELLATION
+I want a refund for a product that had undisclosed defects.,REFUND_REQUEST
+My product has a manufacturing defect.,PRODUCT_ISSUE
+I need help because I cannot receive the verification SMS.,ACCOUNT_ISSUE
+My delivery confirmation came but the parcel is not at the address shown in the photo.,DELIVERY_ISSUE
+I want to report that the product poses a safety risk.,PRODUCT_ISSUE
+I want to know why my account has an alert I cannot dismiss.,ACCOUNT_ISSUE
+I am not receiving OTPs on my registered number.,ACCOUNT_ISSUE
+"I would like a store credit instead of a refund, is that possible?",REFUND_REQUEST
+My building manager has no record of accepting my package.,DELIVERY_ISSUE
+Please abort this order because I do not want it anymore.,ORDER_CANCELLATION
+I want to cancel this order and ensure no future orders are placed automatically.,ORDER_CANCELLATION
+I want to know if my account has been sold or transferred to a third party.,ACCOUNT_ISSUE
+I want to know why my account does not receive newsletters even though I am subscribed.,ACCOUNT_ISSUE
+My account is not loading at all.,ACCOUNT_ISSUE
+The protective case is cracked.,PRODUCT_ISSUE
+I need to reverse a payment that was made in error.,PAYMENT_ISSUE
+Can you tell me if there is a way to view available couriers before choosing delivery?,GENERAL_INQUIRY
+I want to request compensation for the inconvenience of a failed delivery.,DELIVERY_ISSUE
+I want to know if the refund process will affect my loyalty points.,REFUND_REQUEST
+I received a product that has clearly been tested and re-boxed.,PRODUCT_ISSUE
+My delivery failed because the courier entered the wrong access code.,DELIVERY_ISSUE
+The annual plan price shown at signup is different from what I am being charged.,PAYMENT_ISSUE
+Can you check the warehouse status of my order?,ORDER_STATUS
+I do not see a cancellation option in my order history.,ORDER_CANCELLATION
+I never consented to having my parcel left with a neighbour.,DELIVERY_ISSUE
+I want to understand why my item was returned to sender without notice.,DELIVERY_ISSUE
+I want to put a stop to this order while it is still in the warehouse.,ORDER_CANCELLATION
+I want to set up a secondary user for my account.,ACCOUNT_ISSUE
+What are the accepted file types for uploading documents during support requests?,GENERAL_INQUIRY
+I want to escalate my refund request to a manager.,REFUND_REQUEST
+I want to know when to expect the credited amount for my return.,REFUND_REQUEST
+I need to cancel as I am no longer at the delivery address.,ORDER_CANCELLATION
+I need to know if the payment amount includes any third-party fees.,PAYMENT_ISSUE
+I want to know when the warehouse received my order.,ORDER_STATUS
+Can I request an order confirmation in a specific format for business records?,GENERAL_INQUIRY
+I need my order to arrive by a specific date and need a commitment.,ORDER_STATUS
+I need to arrange for my parcel to be collected from a depot.,DELIVERY_ISSUE
+I cannot track my order using the link in the confirmation email.,ORDER_STATUS
+I deserve a refund because the item was completely different from the photos.,REFUND_REQUEST
+I purchased something for a gift and need to know when it arrives.,ORDER_STATUS
+Do you offer any promotions for existing customers?,GENERAL_INQUIRY
+I want to report a failed delivery that was not communicated to me.,DELIVERY_ISSUE
+I want to prevent my order from going forward at this point.,ORDER_CANCELLATION
+I was given an incorrect tracking number and cannot trace my delivery.,DELIVERY_ISSUE
+I want to know if product bundles can be customised.,GENERAL_INQUIRY
+I need to know why my loyalty tier was reset.,ACCOUNT_ISSUE
+I need to end this transaction before any shipping costs are incurred.,ORDER_CANCELLATION
+My product is making a burning smell after using it for five minutes.,PRODUCT_ISSUE
+I need my order cancelled because I have already received this item as a gift.,ORDER_CANCELLATION
+I need to report that my delivery never happened despite the confirmation.,DELIVERY_ISSUE
+The product's hinge mechanism is reversed from the description.,PRODUCT_ISSUE
+How do I remove an item from my wishlist?,GENERAL_INQUIRY
+Do you offer student discounts?,GENERAL_INQUIRY
+My account does not display my previous chat history with support.,ACCOUNT_ISSUE
+My account was locked because of a suspicious address change I made legitimately.,ACCOUNT_ISSUE
+My order was supposed to arrive between Tuesday and Thursday but nothing came.,ORDER_STATUS
+Do you have an escalation path if my issue is not resolved at first contact?,GENERAL_INQUIRY
+Can you tell me how I can find products that are ethically sourced?,GENERAL_INQUIRY
+Can you tell me if there is a way to set up automatic reordering?,GENERAL_INQUIRY
+My order is listed as delivered but neither I nor my neighbors have it.,DELIVERY_ISSUE
+I need a new verification code because the old one expired.,ACCOUNT_ISSUE
+I want to know if there are any delays affecting orders to my region.,ORDER_STATUS
+I want to terminate my order because I am no longer at the same delivery location.,ORDER_CANCELLATION
+I want to cancel my order because there is a price error on the site.,ORDER_CANCELLATION
+Please stop my order from being processed.,ORDER_CANCELLATION
+I found a foreign object inside the sealed product.,PRODUCT_ISSUE
+The product firmware is so outdated that features do not work.,PRODUCT_ISSUE
+I am unable to upload my identity verification documents.,ACCOUNT_ISSUE
+I want to claim a refund for a voucher that was incorrectly invalidated.,REFUND_REQUEST
+I cannot see the subscription section in my account.,ACCOUNT_ISSUE
+My credit card statement shows a charge I never made on your platform.,PAYMENT_ISSUE
+How is free shipping calculated?,GENERAL_INQUIRY
+I want to know if my account was included in a data export shared with advertisers.,ACCOUNT_ISSUE
+My order shows as partially shipped but I do not know what that means.,ORDER_STATUS
+I want to cancel an order that is awaiting payment confirmation.,ORDER_CANCELLATION
+I need to know if my order is on the same consignment as another package.,ORDER_STATUS
+My payment method expired and I need to update it urgently.,PAYMENT_ISSUE
+I want to call off this order because I need a different specification.,ORDER_CANCELLATION
+I need to know if the courier company has a weekend delivery option.,DELIVERY_ISSUE
+I want to request a full refund for my order.,REFUND_REQUEST
+The courier app keeps showing a different address than the one I entered.,DELIVERY_ISSUE
+My order page does not show any courier or tracking information.,ORDER_STATUS
+I want to know the timeline for a refund once a return is scanned at the warehouse.,REFUND_REQUEST
+I need to cancel an in-store pickup order.,ORDER_CANCELLATION
+Please confirm that my cancellation request has been received.,ORDER_CANCELLATION
+I want to request a partial refund for a bundle where one item was missing.,REFUND_REQUEST
+I want to cancel just the most expensive item from my order.,ORDER_CANCELLATION
+My delivery address was correct but the item went to another city.,DELIVERY_ISSUE
+I want to know if you offer any incentives for leaving a product review.,GENERAL_INQUIRY
+My item did not come with the QR code required to activate it.,PRODUCT_ISSUE
+I need to know if there is an option for a timed delivery slot.,DELIVERY_ISSUE
+My delivery was assigned to a courier company I did not select.,DELIVERY_ISSUE
+My package came with someone else's address label over mine.,DELIVERY_ISSUE
+I want to report that the product material does not match the listed grade.,PRODUCT_ISSUE
+I ordered in the wrong country store and want to cancel.,ORDER_CANCELLATION
+I ordered two days ago under express and it still has not shipped.,ORDER_STATUS
+Do you have a support escalation matrix I can reference?,GENERAL_INQUIRY
+Can you share an approximate arrival date?,ORDER_STATUS
+I am unable to view my past orders in my account.,ACCOUNT_ISSUE
+I cancelled within the allowed cancellation window and need a refund.,REFUND_REQUEST
+The product arrived with missing parts.,PRODUCT_ISSUE
+I want a refund for the shipping charge since the item arrived late.,REFUND_REQUEST
+The tracking shows delivered but it is not at my door or mailbox.,DELIVERY_ISSUE
+My delivery confirmation email shows a photo of a house that is not mine.,DELIVERY_ISSUE
+The color of the product is completely different from what was shown.,PRODUCT_ISSUE
+My refund was confirmed but never appeared on my bank statement.,REFUND_REQUEST
+My cryptocurrency payment was sent but not credited to my account.,PAYMENT_ISSUE
+My refund is showing as failed in the portal.,REFUND_REQUEST
+I want to know if your loyalty programme has a point expiry policy.,GENERAL_INQUIRY
+My account balance was reduced but I never got an order confirmation.,PAYMENT_ISSUE
+I want to report a product that has a defective motion sensor.,PRODUCT_ISSUE
+I want to know if digital products can be gifted to someone else.,GENERAL_INQUIRY
+My account was compromised and orders were placed without my knowledge.,ACCOUNT_ISSUE
+The parcel was clearly dropped and the fragile sticker was ignored.,DELIVERY_ISSUE
+Can you tell me if I can set a spending limit on a shared account?,GENERAL_INQUIRY
+What are your business hours?,GENERAL_INQUIRY
+I want to cancel the subscription order that renews automatically.,ORDER_CANCELLATION
+I need a refund because the gift card I purchased was never activated.,REFUND_REQUEST
+I ordered with two-day shipping but it has been four days.,ORDER_STATUS
+What is the purpose of the product rating system?,GENERAL_INQUIRY
+I am being billed every two weeks instead of monthly as agreed.,PAYMENT_ISSUE
+I want to know if my purchase has cleared processing.,ORDER_STATUS
+I cannot locate my parcel after the courier said it was delivered.,DELIVERY_ISSUE
+I want to understand the terms under which you share data with couriers.,GENERAL_INQUIRY
+I need to know if my parcel will require a signature on arrival.,ORDER_STATUS
+What is your cancellation policy for subscription plans?,GENERAL_INQUIRY
+I want to request a refund for an item that failed a safety test I conducted at home.,REFUND_REQUEST
+I want to cancel my pre-order since the release date has been pushed back.,ORDER_CANCELLATION
+My product arrived in a plain box without any original branding.,PRODUCT_ISSUE
+I want to know if there are any delays with my current order.,ORDER_STATUS
+My account shows a different membership tier than what I paid for.,ACCOUNT_ISSUE
+I want a refund because the product manual had incorrect safety information.,REFUND_REQUEST
+I need a replacement delivery because the first attempt was unsuccessful.,DELIVERY_ISSUE
+I have been waiting over a week for a small item I ordered.,ORDER_STATUS
+Do you have a service level agreement for premium subscription members?,GENERAL_INQUIRY
+My refund was confirmed by chat but never processed by billing.,REFUND_REQUEST
+I want to know why my scheduled delivery was missed.,DELIVERY_ISSUE
+I want to know if the product listing includes the country of manufacture.,GENERAL_INQUIRY
+My UPI payment was deducted but the order was not created.,PAYMENT_ISSUE
+I want to clarify whether I was charged in local currency or foreign currency.,PAYMENT_ISSUE
+The product cord is frayed at the base which is a safety hazard.,PRODUCT_ISSUE
+My order has been in packaging stage for more than two days.,ORDER_STATUS
+Do you have a store near my city?,GENERAL_INQUIRY
+My payment was processed but the item was out of stock.,PAYMENT_ISSUE
+"I need to return a product that was DOA, meaning dead on arrival.",PRODUCT_ISSUE
+My delivery failed even though I left access instructions in my account.,DELIVERY_ISSUE
+I need help because I cannot view the order details page.,ORDER_STATUS
+I want to flag that I was charged during a period when my account was supposed to be paused.,PAYMENT_ISSUE
+I want to call back this order placed on the wrong day.,ORDER_CANCELLATION
+I want to rescind my recent purchase.,ORDER_CANCELLATION
+I returned the item by mail and have the receipt but no refund yet.,REFUND_REQUEST
+I want to request the cancellation of an order that is pending verification.,ORDER_CANCELLATION
+Please check what happened to my order placed on Monday.,ORDER_STATUS
+I want to report that the checkout session expired after I entered my card details.,PAYMENT_ISSUE
+My delivery has been sitting at the local depot for five days.,DELIVERY_ISSUE
+I returned the item in original packaging and the refund has not arrived.,REFUND_REQUEST
+I need to know if there is a grace period after a failed payment.,PAYMENT_ISSUE
+My package had the fragile label on it but was clearly mishandled.,DELIVERY_ISSUE
+Do you have a user community or forum I can join?,GENERAL_INQUIRY
+I need to know if cancellation is free at this stage.,ORDER_CANCELLATION
+My package was opened at customs and items were removed without explanation.,DELIVERY_ISSUE
+Can I get a price estimate before confirming my order?,GENERAL_INQUIRY
+Is there a loyalty program I can join?,GENERAL_INQUIRY
+I want to know why the delivery confirmation was sent before the item arrived.,DELIVERY_ISSUE
+I am getting a payment declined error on every card I try.,PAYMENT_ISSUE
+My delivery was supposed to come via secure channel but was left at the door.,DELIVERY_ISSUE
+I want a refund because I was not informed about a mandatory subscription at checkout.,REFUND_REQUEST
+Can I shop using a prepaid card?,GENERAL_INQUIRY
+The measurement label on the product does not match the actual size.,PRODUCT_ISSUE
+I requested delivery to my office and it went to my home instead.,DELIVERY_ISSUE
+My password reset email is not arriving.,ACCOUNT_ISSUE
+I want to add a business address to my account.,ACCOUNT_ISSUE
+My order is listed as delayed due to weather but the weather was fine here.,ORDER_STATUS
+My social login stopped working after a recent update.,ACCOUNT_ISSUE
+"I bought the item on sale but was charged full price, please refund the difference.",REFUND_REQUEST
+I received a broken item in my order.,PRODUCT_ISSUE
+I need a formal invoice for a business expense claim.,PAYMENT_ISSUE
+I want to report a product whose packaging claims features the product does not have.,PRODUCT_ISSUE
+I want to exit this purchase because I do not trust the seller anymore.,ORDER_CANCELLATION
+Do you offer any subscription plan that includes free returns?,GENERAL_INQUIRY
+I need a refund for a service I cancelled but was still charged for.,REFUND_REQUEST
+My subscription benefits are not showing in my account.,ACCOUNT_ISSUE
+Nobody has attempted delivery and there is no update from the courier.,DELIVERY_ISSUE
+My device screen displays half the brightness of what is advertised.,PRODUCT_ISSUE
+The item is poorly assembled and wobbles.,PRODUCT_ISSUE
+I want to cancel this order and reorder with updated delivery preferences.,ORDER_CANCELLATION
+I would like to confirm that all items in my order are being shipped together.,ORDER_STATUS
+My order was placed without my consent and I want it cancelled.,ORDER_CANCELLATION
+My order page shows all items as processing except one that shows as shipped.,ORDER_STATUS
+I need to pay an outstanding balance and the payment link is broken.,PAYMENT_ISSUE
+Is there a live chat option available on your website?,GENERAL_INQUIRY
+My parcel was rescheduled five times and I still have not received it.,DELIVERY_ISSUE
+My account has been restricted and no reason was given.,ACCOUNT_ISSUE
+I disputed the charge with my bank and would prefer to settle it with you directly.,REFUND_REQUEST
+I want to know if there is a way to request a specific courier for my deliveries.,DELIVERY_ISSUE
+I noticed the package had been opened and re-sealed before it reached me.,DELIVERY_ISSUE
+I need a copy of all payment receipts from the last six months.,PAYMENT_ISSUE
+I received an empty box with no product inside.,PRODUCT_ISSUE
+My item came with duplicate parts and missing unique components.,PRODUCT_ISSUE
+I need a refund for an item I never received.,REFUND_REQUEST
+I cannot find my order at all even though I have the order number.,ORDER_STATUS
+I am at a temporary address and need my delivery redirected urgently.,DELIVERY_ISSUE
+I want to request a cancellation of a pending charge before it clears.,PAYMENT_ISSUE
+I need a refund because the item I ordered came without documentation.,REFUND_REQUEST
+My order was out for delivery yesterday but the driver did not come.,ORDER_STATUS
+I cannot access the account support section in the help centre.,ACCOUNT_ISSUE
+I need to know if there is a minimum payment required to keep my account active.,PAYMENT_ISSUE
+The order I placed last month has had no movement in the past two weeks.,ORDER_STATUS
+I paid using a voucher but I was still charged the full amount.,PAYMENT_ISSUE
+My account dashboard shows a different timezone than my actual location.,ACCOUNT_ISSUE
+I want a refund for the difference between what I paid and the sale price that started the next day.,REFUND_REQUEST
+My account notification settings do not save.,ACCOUNT_ISSUE
+I want to know if same-day delivery is available every day of the week.,GENERAL_INQUIRY
+My account subscription status does not match what I was billed for.,ACCOUNT_ISSUE
+What happens if an item I want is out of stock?,GENERAL_INQUIRY
+I want to withdraw this purchase because the gift I ordered is no longer needed.,ORDER_CANCELLATION
+I want to cancel this pending order right away.,ORDER_CANCELLATION
+I am being charged for a subscription I already cancelled.,PAYMENT_ISSUE
+The item is listed as dishwasher safe but it warped after the first wash.,PRODUCT_ISSUE
+I was asked to provide more information for my refund but already did so twice.,REFUND_REQUEST
+I am asked to verify my account every single time I open the app.,ACCOUNT_ISSUE
+My device's storage is significantly less than the advertised capacity.,PRODUCT_ISSUE
+I need to cancel an order that was confirmed before I could apply my discount.,ORDER_CANCELLATION
+I want to report that the product adhesive failed on first use.,PRODUCT_ISSUE
+I need to know why the system shows two different outstanding amounts.,PAYMENT_ISSUE
+The zipper on the product broke the first time I used it.,PRODUCT_ISSUE
+My bank blocked the payment and I need to know the reason code.,PAYMENT_ISSUE
+My order status has not changed since I placed it five days ago.,ORDER_STATUS
+I want to request a refund for excess shipping charges.,REFUND_REQUEST
+My backup email is not receiving verification codes.,ACCOUNT_ISSUE
+The delivery slot I booked is no longer showing in my account.,DELIVERY_ISSUE
+I cannot change my email address in the account settings.,ACCOUNT_ISSUE
+I need to end this order because the guarantee terms were not what I expected.,ORDER_CANCELLATION
+My address is correct on the order but the courier system shows otherwise.,DELIVERY_ISSUE
+My account subscription renewal date changed without my input.,ACCOUNT_ISSUE
+I need to know if any customs fees are expected before my parcel is delivered.,ORDER_STATUS
+I cannot change the billing address on my account.,PAYMENT_ISSUE
+I want to know if the courier made any delivery attempts at all.,DELIVERY_ISSUE
+I want to know if my account data was affected by a reported breach.,ACCOUNT_ISSUE
+I need written confirmation that my refund has been approved.,REFUND_REQUEST
+Can I change my newsletter subscription preferences?,GENERAL_INQUIRY
+My package went missing after the courier marked it delivered.,DELIVERY_ISSUE
+I need to cancel an order placed on behalf of someone who no longer wants it.,ORDER_CANCELLATION
+I received an item that has a recall notice associated with it.,PRODUCT_ISSUE
+The product stops working whenever I do what the instructions say.,PRODUCT_ISSUE
+Can you cancel my order and issue a refund?,ORDER_CANCELLATION
+What is the name of the courier company delivering my order?,ORDER_STATUS
+The product I received has a chip on the corner that makes it unusable.,PRODUCT_ISSUE
+I did not receive any instruction about how to collect my parcel from the depot.,DELIVERY_ISSUE
+Is my delivery scheduled for today?,ORDER_STATUS
+I have been given a delivery window of a whole week which is unacceptable.,DELIVERY_ISSUE
+I want to know if installment payments are available for large orders.,PAYMENT_ISSUE
+My product's key feature as advertised simply does not work.,PRODUCT_ISSUE
+I sent back two items but only received a refund for one.,REFUND_REQUEST
+My item was listed as genuine but I have strong reason to believe it is a replica.,PRODUCT_ISSUE
+I cancelled the order but the system still shows it as active.,ORDER_CANCELLATION
+My payment was deducted twice.,PAYMENT_ISSUE
+I would like a breakdown of all charges made to my account this month.,PAYMENT_ISSUE
+I need help because my account access is blocked due to an identity check.,ACCOUNT_ISSUE
+The two-step verification code is not arriving on my email.,ACCOUNT_ISSUE
+I want to report that my delivery went to the wrong house.,DELIVERY_ISSUE
+Please do not ship my order because I want to cancel before dispatch.,ORDER_CANCELLATION
+I want to know why my delivery attempt was not communicated to me.,DELIVERY_ISSUE
+I need to know if my order is still expected to arrive this week.,ORDER_STATUS
+"I changed my delivery address but the system will not let me update it, so please cancel.",ORDER_CANCELLATION
+My delivery was delayed without any explanation or update.,DELIVERY_ISSUE
+Do you offer priority processing for large or high-value orders?,GENERAL_INQUIRY
+How do I know what items are eligible for a warranty claim?,GENERAL_INQUIRY
+The screen of the device I received is cracked.,PRODUCT_ISSUE
+I returned the item on the same day I received it and I want the refund now.,REFUND_REQUEST
+Please cancel my order immediately.,ORDER_CANCELLATION
+The courier took a photo of a random door to mark delivery as complete.,DELIVERY_ISSUE
+"I want a refund because the service was cancelled by the provider, not by me.",REFUND_REQUEST
+How do I write a complaint formally?,GENERAL_INQUIRY
+I want to report a product that has an incorrect safety rating.,PRODUCT_ISSUE
+Can an agent manually cancel my order if the app will not let me do it?,ORDER_CANCELLATION
+I want to know why the account phone number change requires document upload.,ACCOUNT_ISSUE
+I need to know if I can pay using a bank draft.,PAYMENT_ISSUE
+I want to know if there is a payment extension option available.,PAYMENT_ISSUE
+I want a written update on my order sent to my email.,ORDER_STATUS
+I need to know the exact location of my parcel right now.,ORDER_STATUS
+I placed an order three days ago and have not received any update.,ORDER_STATUS
+My account is showing pending verification for a document I uploaded six months ago.,ACCOUNT_ISSUE
+Can you tell me what verification is required for large orders?,GENERAL_INQUIRY
+I want to know the reason my delivery has been rescheduled.,ORDER_STATUS
+I need urgent processing of my refund because my account is in overdraft.,REFUND_REQUEST
+I need this order nullified immediately.,ORDER_CANCELLATION
+I need an official payment confirmation letter.,PAYMENT_ISSUE
+I need help because I did not receive the sign-up confirmation email.,ACCOUNT_ISSUE
+The box had tape on all sides suggesting it was opened and repackaged.,DELIVERY_ISSUE
+I would like to request a refund for the extended warranty I do not need.,REFUND_REQUEST
+I need to nullify my entire order from this morning.,ORDER_CANCELLATION
+I need to end this transaction before any further processing takes place.,ORDER_CANCELLATION
+I paid via net banking and the confirmation page never loaded.,PAYMENT_ISSUE
+I ordered three weeks ago and there has been zero delivery progress.,DELIVERY_ISSUE
+The courier claimed I refused delivery which is completely false.,DELIVERY_ISSUE
+I cannot add a new delivery contact to my account.,ACCOUNT_ISSUE
+I did not receive a delivery card even though the courier said one was left.,DELIVERY_ISSUE
+I see a charge labelled miscellaneous fees and I do not know what that is.,PAYMENT_ISSUE
+My product arrived fully discharged and will not charge at all.,PRODUCT_ISSUE
+"My order is in preparing stage, can it still be cancelled?",ORDER_CANCELLATION
+My device became extremely hot after just ten minutes of normal use.,PRODUCT_ISSUE
+I want to understand your policy on second-hand or refurbished items.,GENERAL_INQUIRY
+Do you offer a corporate buying program with invoicing?,GENERAL_INQUIRY
+My account activity shows a purchase being made from a country I have never visited.,ACCOUNT_ISSUE
+I want to know why my parcel was rerouted after being assigned to a local courier.,DELIVERY_ISSUE
+I need a refund for a trial subscription that was automatically converted to paid.,REFUND_REQUEST
+My package went to a city I have never lived in.,DELIVERY_ISSUE
+I received a product with scratches all over it.,PRODUCT_ISSUE
+My payment receipt does not list the item I purchased.,PAYMENT_ISSUE
+My payment is being processed in a different currency than my local one.,PAYMENT_ISSUE
+I believe my package was stolen after being left outside.,DELIVERY_ISSUE
+I want a refund credited to my digital wallet rather than my bank card.,REFUND_REQUEST
+I ordered same-day and it is now the next morning with no delivery.,ORDER_STATUS
+I want to understand the process for a business to become a seller on your platform.,GENERAL_INQUIRY
+How often do new products get added to the catalogue?,GENERAL_INQUIRY
+I did not use the product and would like a full refund.,REFUND_REQUEST
+My item has an alignment defect that makes the components fail to fit together.,PRODUCT_ISSUE
+My refund of the security deposit should have arrived by now.,REFUND_REQUEST
+I want to know if my parcel is on the vehicle for today.,DELIVERY_ISSUE
+I want to escalate because three different agents gave me three different timelines for my refund.,REFUND_REQUEST
+My device is showing error codes right out of the box.,PRODUCT_ISSUE
+The glass cover on the item is shattered.,PRODUCT_ISSUE
+The magnetic closure on the product does not work.,PRODUCT_ISSUE
+I need my order cancelled and the amount refunded to my card.,ORDER_CANCELLATION
+I want a refund and I would prefer not to exchange the product.,REFUND_REQUEST
+I need to cancel an order placed when the site was experiencing technical errors.,ORDER_CANCELLATION
+Can you tell me if there is a way to request a product that is not currently listed?,GENERAL_INQUIRY
+Please cancel my order because a better deal is available.,ORDER_CANCELLATION
+I need to verify my identity but the verification page is broken.,ACCOUNT_ISSUE
+Can you tell me if there is a customer satisfaction survey after each order?,GENERAL_INQUIRY
+I want to know why I was charged a convenience fee.,PAYMENT_ISSUE
+My order page shows an outdated estimated delivery date that has already passed.,ORDER_STATUS
+I want to know if there is a recommended browser for the best experience on your site.,GENERAL_INQUIRY
+The delivery date changed suddenly without any notification.,DELIVERY_ISSUE
+I want to know why my delivery was not added to my local collection point.,DELIVERY_ISSUE
+The packaging was sealed but the product inside was used.,PRODUCT_ISSUE
+The delivery was attempted while I was away even though I chose a later slot.,DELIVERY_ISSUE
+I want a refund for my recent purchase.,REFUND_REQUEST
+My item was listed as hypoallergenic but I had an immediate reaction.,PRODUCT_ISSUE
+Can I cancel an order that is still in the processing stage?,ORDER_CANCELLATION
+The item I received was faulty and I want a refund.,REFUND_REQUEST
+I want to know if there is a minimum contract period for subscriptions.,GENERAL_INQUIRY
+I want a refund for excess charges that appeared on my invoice.,REFUND_REQUEST
+I want to split my payment between two cards but the system does not allow it.,PAYMENT_ISSUE
+I want to know how to report a product that is a known counterfeit.,PRODUCT_ISSUE
+I received a product that is flammable in a way that was not disclosed.,PRODUCT_ISSUE
+I want to understand how your loyalty points redemption works for large orders.,GENERAL_INQUIRY
+The delivery estimate on the app shows today but nothing has arrived.,DELIVERY_ISSUE
+My account shows I am signed up for a plan I never selected.,ACCOUNT_ISSUE
+I need this order stopped because I realised I bought the wrong variant.,ORDER_CANCELLATION
+I need to recover my account using my identity documents.,ACCOUNT_ISSUE
+My delivery slot was changed without my agreement.,DELIVERY_ISSUE
+Please confirm my refund request has been received.,REFUND_REQUEST
+What languages does your support team speak?,GENERAL_INQUIRY
+What is the difference between a return and an exchange?,GENERAL_INQUIRY
+I need to know if I can pay the balance in two separate transactions.,PAYMENT_ISSUE
+I received a product that is not food safe even though it was listed as such.,PRODUCT_ISSUE
+I want confirmation that no further charges will be made after my cancellation.,PAYMENT_ISSUE
+I want to know the exact refund amount I am entitled to.,REFUND_REQUEST
+I need to end this order because I realised I cannot install this product at home.,ORDER_CANCELLATION
+My order is flagged for review and I do not know why.,ORDER_STATUS
+My shipping label was created but the parcel has not moved since.,ORDER_STATUS
+I accidentally pressed buy and want to cancel.,ORDER_CANCELLATION
+When will my order be ready to ship?,ORDER_STATUS
+My refund has been delayed by over a month and I need immediate action.,REFUND_REQUEST
+My delivery was confirmed but no photo proof was attached.,DELIVERY_ISSUE
+I want to report a product that is structurally incomplete.,PRODUCT_ISSUE
+I was given a delivery window but no one came within that window.,DELIVERY_ISSUE
+My account is inaccessible from one country but works from another.,ACCOUNT_ISSUE
+I need to know if the failed payment released the hold on my card.,PAYMENT_ISSUE
+My parcel arrived but the contents were different from what I ordered.,DELIVERY_ISSUE
+I am no longer interested in this item and want to call off the order.,ORDER_CANCELLATION
+What is included in your premium customer support package?,GENERAL_INQUIRY
+I need a detailed breakdown of every stage my order has passed through.,ORDER_STATUS
+I want to know if there are repeated delivery problems with this courier for my area.,DELIVERY_ISSUE
+I need to know who to contact to fully delete my account.,ACCOUNT_ISSUE
+I want to know whether you have a service guarantee for premium members.,GENERAL_INQUIRY
+I want to understand the difference between a promotion and a clearance sale.,GENERAL_INQUIRY
+I want to request a refund because a component of the product broke within a week.,REFUND_REQUEST
+The product spilled in transit and ruined everything in the box.,PRODUCT_ISSUE
+My payment shows as cleared on my end but pending on yours.,PAYMENT_ISSUE
+The expected delivery was yesterday and the order still has not arrived.,ORDER_STATUS
+I would like to submit photographic evidence that my package was not delivered.,DELIVERY_ISSUE
+How do I find out if a product has been tested for safety?,GENERAL_INQUIRY
+I want to know if my recent order was included in any shipping batch.,ORDER_STATUS
+Can you tell me if there is a helpdesk ticket number assigned to every query?,GENERAL_INQUIRY
+The battery on the device died within a day of first charge.,PRODUCT_ISSUE
+Are your products covered under any guarantee?,GENERAL_INQUIRY
+I ordered multiple items and want to know if they are all in one shipment.,ORDER_STATUS
+I want to dissolve the order that was placed last night.,ORDER_CANCELLATION
+I cannot access my invoice from my account dashboard.,PAYMENT_ISSUE
+Do you have an audit trail for changes made to my account settings?,GENERAL_INQUIRY
+I cannot find the option to change my payment method.,ACCOUNT_ISSUE
+I need to end this order because I have decided to rent instead of buy.,ORDER_CANCELLATION
+I want to cancel my order and explore other options.,ORDER_CANCELLATION
+What is the process for joining your affiliate program?,GENERAL_INQUIRY
+My package was flagged as oversized and held at a depot.,DELIVERY_ISSUE
+I ordered a product that is now showing out of stock and I want to cancel.,ORDER_CANCELLATION
+My item is visibly used and has fingerprints on the internal components.,PRODUCT_ISSUE
+I placed an order on the website and received no order ID.,ORDER_STATUS
+I want to report a quality issue with the item I received.,PRODUCT_ISSUE
+I want to report a product that has an incorrect expiry date on the label.,PRODUCT_ISSUE
+I want to know when my order was last scanned by the courier.,ORDER_STATUS
+I need to know why the payment processing time was unusually long.,PAYMENT_ISSUE
+My bank has placed a hold because of an unusual transaction with your platform.,PAYMENT_ISSUE
+I want to know if my parcel weight caused the delivery failure.,DELIVERY_ISSUE
+I need help setting up recurring billing for my subscription.,PAYMENT_ISSUE
+I want compensation for a delivery that failed and caused me financial loss.,DELIVERY_ISSUE
+I want to know if the product rating system is verified or curated.,GENERAL_INQUIRY
+I want to understand the difference between in-warranty and out-of-warranty service.,GENERAL_INQUIRY
+Can I place an order over the phone?,GENERAL_INQUIRY
+I want to cancel my next scheduled delivery in a subscription.,ORDER_CANCELLATION
+I want to know the exact amount I will receive as a refund.,REFUND_REQUEST
+I sent the item back and have tracking proof but no refund has arrived.,REFUND_REQUEST
+My delivery was marked delivered at a time when no courier could have been in the area.,DELIVERY_ISSUE
+I returned both items in one box but only got credited for one.,REFUND_REQUEST
+Can you tell me if I can opt into receiving exclusive member-only offers?,GENERAL_INQUIRY
+I want to report a product that has a defective Bluetooth module.,PRODUCT_ISSUE
+I want to escalate my refund request which has been pending for a month.,REFUND_REQUEST
+The tracking number shows the parcel is at a facility in another state.,DELIVERY_ISSUE
+I want to understand the terms for redeeming a gift certificate online.,GENERAL_INQUIRY
+I want to understand how the waitlist works for out-of-stock products.,GENERAL_INQUIRY
+I want to know if the payment failure affected my account credit rating.,PAYMENT_ISSUE
+My delivery was missed because the driver left the wrong collection card.,DELIVERY_ISSUE
+I want to know if I can transfer my account to a different country.,ACCOUNT_ISSUE
+The delivery was marked as complete but I never received it.,DELIVERY_ISSUE
+I tried to modify my order but the app cancelled it without my approval.,ORDER_CANCELLATION
+I received a counterfeit product.,PRODUCT_ISSUE
+My email address change is pending verification for a week.,ACCOUNT_ISSUE
+I want to flag that the product specifications on the website are inaccurate.,PRODUCT_ISSUE
+I need to know if the failed payment has been voided or is still pending.,PAYMENT_ISSUE
+I accidentally ordered the same product twice and want to cancel one.,ORDER_CANCELLATION
+I cannot pay because the system says my session has timed out at the payment stage.,PAYMENT_ISSUE
+My product's temperature control does not work as stated.,PRODUCT_ISSUE
+I need to cancel this order because I am not allowed to expense this item.,ORDER_CANCELLATION
+Can you tell me if you have any partnerships with other loyalty schemes?,GENERAL_INQUIRY
+The product volume is different from what the label says.,PRODUCT_ISSUE
+I cannot enable biometric login on my account.,ACCOUNT_ISSUE
+The delivery failed on a day that I was confirmed to be home.,DELIVERY_ISSUE
+I want to exit this transaction because I found a better warranty elsewhere.,ORDER_CANCELLATION
+My product's output does not meet the stated specification under any condition.,PRODUCT_ISSUE
+I want to cancel this order and use the wallet balance instead.,ORDER_CANCELLATION
+My building has a reception desk but the courier left the item outside.,DELIVERY_ISSUE
+My payment was split automatically without my agreement.,PAYMENT_ISSUE
+I need this order cancelled because I have entered the wrong delivery date.,ORDER_CANCELLATION
+I need to cancel this order as the item is now being discontinued.,ORDER_CANCELLATION
+What is the difference between repair and replacement under warranty?,GENERAL_INQUIRY
+My order confirmation was sent to the wrong email address.,ORDER_STATUS
+I want a refund for a purchase that falls under the buyer protection guarantee.,REFUND_REQUEST
+I need to reset my security questions.,ACCOUNT_ISSUE
+I want to know why my account was charged a dormancy fee.,ACCOUNT_ISSUE
+I want to know why the courier service charged me extra for my delivery.,DELIVERY_ISSUE
+How do I redeem my loyalty points?,GENERAL_INQUIRY
+I am not satisfied with the service and want to cancel my pending order.,ORDER_CANCELLATION
+What happens if I miss the return window by a day?,GENERAL_INQUIRY
+The included remote control does not work with the product.,PRODUCT_ISSUE
+I need a refund because the online course I purchased has been taken offline.,REFUND_REQUEST
+I want to know if your loyalty points can be used as partial payment.,GENERAL_INQUIRY
+I want to report a suspicious charge that appeared this morning.,PAYMENT_ISSUE
+I want to know if my delivery was affected by a reported courier strike.,DELIVERY_ISSUE
+I need a new delivery date communicated to me in writing.,DELIVERY_ISSUE
+I need help because I was automatically switched to a lower tier of membership.,ACCOUNT_ISSUE
+The return period has not expired yet and I want to initiate a refund now.,REFUND_REQUEST
+Do you offer promotional events for existing customers as well as new ones?,GENERAL_INQUIRY
+I need a replacement delivery arranged since the original one failed.,DELIVERY_ISSUE
+I want to flag a potentially fraudulent charge on my account.,PAYMENT_ISSUE
+I want to understand the process for filing a formal complaint.,GENERAL_INQUIRY
+I want to report a product that has an internal rattling sound.,PRODUCT_ISSUE
+I am still waiting for a parcel that was due two weeks ago.,DELIVERY_ISSUE
+I want to know when to expect my refund after the return was confirmed at the warehouse.,REFUND_REQUEST
+I need to end this purchase before dispatch.,ORDER_CANCELLATION
+Why is there no estimated delivery time shown for my order?,ORDER_STATUS
+I want to cancel and re-order with a gift message.,ORDER_CANCELLATION
+I want to call off this order because the product listing was inaccurate.,ORDER_CANCELLATION
+I want to know what documents I need to sign up for a business account.,GENERAL_INQUIRY
+I want to withdraw this order before it enters any fulfilment stage.,ORDER_CANCELLATION
+I want to request a chargeback if the refund is not processed today.,REFUND_REQUEST
+My international card is not being accepted at checkout.,PAYMENT_ISSUE
+My account verification badge was removed without explanation.,ACCOUNT_ISSUE
+I want to report that the final checkout amount was different from the agreed price.,PAYMENT_ISSUE
+I need to cancel an order that was placed twice by accident.,ORDER_CANCELLATION
+I need to know if my parcel is on its way back to the sender.,DELIVERY_ISSUE
+Do you offer a money-back guarantee on all products?,GENERAL_INQUIRY
+I want a refund for a bundle where the main item was not delivered.,REFUND_REQUEST
+I signed in with the correct password but I see someone else's account information.,ACCOUNT_ISSUE
+I expected a notification when my order shipped but received nothing.,ORDER_STATUS
+I need to know why my account requires a new device authorisation every time.,ACCOUNT_ISSUE
+One of the wheels on the product is missing.,PRODUCT_ISSUE
+I want to escalate a payment dispute that has been open for two weeks.,PAYMENT_ISSUE
+The discount code I entered was accepted but not deducted from the total.,PAYMENT_ISSUE
+My order does not appear in the orders section of my account.,ORDER_STATUS
+I want to know if there is a next-day redelivery guarantee.,DELIVERY_ISSUE
+I need to know if there is an alternative way to pay when cards fail.,PAYMENT_ISSUE
+I am following up on a refund I requested on the first of this month.,REFUND_REQUEST
+I want a refund for a purchase where the payment was duplicated.,REFUND_REQUEST
+I want to report that the product lost its shape after a single use.,PRODUCT_ISSUE
+Can you investigate why my shipment has not moved in 48 hours?,ORDER_STATUS
+The product colour has faded significantly even without exposure to sunlight.,PRODUCT_ISSUE
+My subscription was not cancelled on time and I was charged again.,REFUND_REQUEST
+Could you please update me on my order?,ORDER_STATUS
+The electronic component I received does not turn on.,PRODUCT_ISSUE
+Can I request product documentation in PDF format?,GENERAL_INQUIRY
+I need to know why I was asked to re-verify my card three times.,PAYMENT_ISSUE
+I cannot save changes to my delivery address.,ACCOUNT_ISSUE
+I want to report a possible fraudulent transaction on my account.,PAYMENT_ISSUE
+I am getting an error when trying to pay with a corporate card.,PAYMENT_ISSUE
+My payment shows as disputed by the bank and I need your help resolving it.,PAYMENT_ISSUE
+My parcel is too big for the mailbox but the courier did not bring it to my door.,DELIVERY_ISSUE
+I need a refund for a product that was out of warranty but had a known defect.,REFUND_REQUEST
+I want to understand the process for joining your early access programme for new products.,GENERAL_INQUIRY
+I want to know the name of the team handling my refund request.,REFUND_REQUEST
+I need to cancel this order placed during a glitchy checkout session.,ORDER_CANCELLATION
+I want to report a payment that was deducted but not attributed to any order.,PAYMENT_ISSUE
+I need a refund because the product is under a legal advisory against its use.,REFUND_REQUEST
+My device WiFi chip is defective based on diagnostic tests.,PRODUCT_ISSUE
+I need a detailed transaction log for the last billing period.,PAYMENT_ISSUE
+I want to request a refund because the item was significantly smaller than described.,REFUND_REQUEST
+I need to know if there is a surcharge for paying with a foreign card.,PAYMENT_ISSUE
+I want to understand your policy for handling a complaint about a third-party seller.,GENERAL_INQUIRY
+The device I received does not support the resolution listed.,PRODUCT_ISSUE
+The product quality was much lower than advertised so I want a refund.,REFUND_REQUEST
+I am trying to pay but the payment gateway keeps timing out.,PAYMENT_ISSUE
+The product shorted out when I first plugged it in.,PRODUCT_ISSUE
+How do I request an accessibility feature for the website?,GENERAL_INQUIRY
+My parcel was left with a third-party collection agent I never authorised.,DELIVERY_ISSUE
+I tried resetting my password but the link expired.,ACCOUNT_ISSUE
+I signed for a package but it was not mine.,DELIVERY_ISSUE
+My refund was split and I am still missing the larger portion.,REFUND_REQUEST
+My item has peeling edges after less than a week of use.,PRODUCT_ISSUE
+I ordered three units and the status shows only two are being shipped.,ORDER_STATUS
+I need to cancel this order because it is a duplicate of a previous purchase.,ORDER_CANCELLATION
+I want to understand the process for requesting a custom order.,GENERAL_INQUIRY
+I am unable to remove an old payment method from my account.,PAYMENT_ISSUE
+I need to know if my account information is visible to other users.,ACCOUNT_ISSUE
+I am confused because the status switched from shipped back to processing.,ORDER_STATUS
+I want to know why I was charged interest on an installment that was paid on time.,PAYMENT_ISSUE
+I pressed confirm order but I did not intend to and want to reverse it.,ORDER_CANCELLATION
+I want to pull back my order because I do not need it urgently anymore.,ORDER_CANCELLATION
+I arranged for someone to receive my package but the courier refused.,DELIVERY_ISSUE
+I see three different estimated dates and I need clarification.,ORDER_STATUS
+My account has been compromised and I need an immediate password change.,ACCOUNT_ISSUE
+I want to know when to expect the delivery so I can plan to be home.,ORDER_STATUS
+Can I shop without creating an account?,GENERAL_INQUIRY
+The tracking shows my package is stuck at customs.,DELIVERY_ISSUE
+I cannot activate the product because the registration code is already used.,PRODUCT_ISSUE
+I want to cancel and place a new order with a discount code I just received.,ORDER_CANCELLATION
+I want to nullify this order that was just placed.,ORDER_CANCELLATION
+My order was placed five days ago and it is still showing as received.,ORDER_STATUS
+I want to know if the refund process is different for international orders.,REFUND_REQUEST
+My wallet shows no credit despite the refund being confirmed by an agent.,REFUND_REQUEST
+I need a formal investigation into my missing delivery.,DELIVERY_ISSUE
+I need this order cancelled urgently and a confirmation sent to me.,ORDER_CANCELLATION
+I was charged twice for the same order.,PAYMENT_ISSUE
+Do you have a programme where I can earn points on every purchase?,GENERAL_INQUIRY
+The product voltage is not compatible with the local standard.,PRODUCT_ISSUE
+I want to undo the order I just submitted.,ORDER_CANCELLATION
+I want to confirm that my order is on its way.,ORDER_STATUS
+I want to review and update my privacy settings.,ACCOUNT_ISSUE
+I want to stop my order from shipping.,ORDER_CANCELLATION
+I need a new delivery attempt arranged urgently.,DELIVERY_ISSUE
+I need my order cancelled because the site showed the wrong price.,ORDER_CANCELLATION
+I returned the shoes because they were the wrong model and I want my money back.,REFUND_REQUEST
+My saved card was deleted and now I cannot complete my purchase.,PAYMENT_ISSUE
+What is the process for requesting a custom packaging option?,GENERAL_INQUIRY
+The product I received is damaged.,PRODUCT_ISSUE
+My bank statement shows two authorizations for the same transaction.,PAYMENT_ISSUE
+My package is showing in a warehouse that is in the wrong city.,ORDER_STATUS
+I want confirmation that my refund is being processed.,REFUND_REQUEST
+I want to cancel but the website keeps saying try again later.,ORDER_CANCELLATION
+My package has not arrived even though the expected date has passed.,DELIVERY_ISSUE
+I want to know when my item left the seller warehouse.,ORDER_STATUS
+I want a refund and I expect a response within 24 hours.,REFUND_REQUEST
+I need my order status updated as soon as possible.,ORDER_STATUS
+I need to confirm that you have received my order.,ORDER_STATUS
+I am receiving conflicting messages about whether my payment succeeded.,PAYMENT_ISSUE
+The delivery notification said it was delivered but my doorstep is empty.,DELIVERY_ISSUE
+I want to cancel this order because a comparable item is cheaper elsewhere.,ORDER_CANCELLATION
+I want to know if your website supports screen reader software.,GENERAL_INQUIRY
+I want to know if my overseas order has cleared the import inspection.,ORDER_STATUS
+I need a refund because the product was marked as new but was clearly used.,REFUND_REQUEST
+I want to terminate this purchase because I no longer need it urgently.,ORDER_CANCELLATION
+I want to call off this purchase because the item is now on a recall list.,ORDER_CANCELLATION
+I need to verify my billing details before my next payment date.,PAYMENT_ISSUE
+What is the process for reporting a counterfeit product?,GENERAL_INQUIRY
+The parcel was sent back to the warehouse without a delivery attempt.,DELIVERY_ISSUE
+What is the process for escalating a support ticket?,GENERAL_INQUIRY
+I want to know why the payment confirmation email is different from my bank statement.,PAYMENT_ISSUE
+I want to request a refund because I never consented to the final charge.,REFUND_REQUEST
+My payment was deducted but the page showed a failure message.,PAYMENT_ISSUE
+I need to end this order because delivery to my area takes too long.,ORDER_CANCELLATION
+I cannot complete checkout because the payment page shows a blank screen.,PAYMENT_ISSUE
+My bank has no record of a pending refund from your company.,REFUND_REQUEST
+I need a confirmation that no charge will be made until I approve.,PAYMENT_ISSUE
+Do you have a process for reporting errors or inaccuracies in product listings?,GENERAL_INQUIRY
+I want to know if there are any conditions for earning double loyalty points.,GENERAL_INQUIRY
+Do you offer any discounts for military personnel?,GENERAL_INQUIRY
+I want to escalate the lack of updates on my order to a supervisor.,ORDER_STATUS
+Please cancel my order because it was placed at the wrong store location.,ORDER_CANCELLATION
+What does the green verified badge on a product listing mean?,GENERAL_INQUIRY
+I need my parcel delivered to me today as originally scheduled.,DELIVERY_ISSUE
+I need to cancel an order because the product compatibility was not what I expected.,ORDER_CANCELLATION
+How do I access my purchase invoice?,GENERAL_INQUIRY
+I need to know if there is a way to pay using a purchase order.,PAYMENT_ISSUE
+I ordered the wrong size and want a refund after returning it.,REFUND_REQUEST
+I entered my payment details correctly but it still says payment failed.,PAYMENT_ISSUE
+Can you tell me if there is a physical store I can visit for support?,GENERAL_INQUIRY
+I want to call off this order because the product does not come with a user manual.,ORDER_CANCELLATION
+I was told a refund would be processed in five to seven days but it is day twelve.,REFUND_REQUEST
+My card was charged but the order was not placed.,PAYMENT_ISSUE
+I need to cancel the order I made this morning.,ORDER_CANCELLATION
+I need a partial refund for the items missing from my order.,REFUND_REQUEST
+I ordered the wrong item and want to cancel before it ships.,ORDER_CANCELLATION
+I want to know why my account age shows as a new account even though I signed up years ago.,ACCOUNT_ISSUE
+My order was incorrectly marked as delivered at 2 AM.,DELIVERY_ISSUE
+My device screen tint is completely different from what was shown in photos.,PRODUCT_ISSUE
+I attempted to cancel online and nothing happened.,ORDER_CANCELLATION
+I received a product with a short circuit that tripped my home fuse.,PRODUCT_ISSUE
+My delivery confirmation email is missing but I see the charge on my card.,ORDER_STATUS
+I cannot link my new bank account for payments.,ACCOUNT_ISSUE
+I want to understand how to make a claim under your buyer protection scheme.,GENERAL_INQUIRY
+I need to know why my account requires re-verification after a password change.,ACCOUNT_ISSUE
+My delivery was dropped at a post office that is closed on weekends.,DELIVERY_ISSUE
+What is the standard processing time for a new order?,GENERAL_INQUIRY
+My order was cancelled but the refund has not appeared in my account.,REFUND_REQUEST
+I want to export my account data.,ACCOUNT_ISSUE
+I paid in full but the portal still shows an outstanding balance.,PAYMENT_ISSUE
+I want to know if the courier has a complaints procedure I can use.,DELIVERY_ISSUE
+My delivery has not moved out of processing in four days.,ORDER_STATUS
+My refund was initiated but I see it was later reversed for no reason.,REFUND_REQUEST
+What is the process for suggesting a new product to your team?,GENERAL_INQUIRY
+I would really appreciate a status update on my pending order.,ORDER_STATUS
+My order is marked as delivered but it was sent to a pick-up point I did not select.,ORDER_STATUS
+I cannot see the tracking event history in my account.,ORDER_STATUS
+I keep getting locked out after two login attempts.,ACCOUNT_ISSUE
+I am legally entitled to a refund under consumer protection rules.,REFUND_REQUEST
+I want to cancel this order because I found a negative review after purchasing.,ORDER_CANCELLATION
+I want to call back my order while it is still in the processing stage.,ORDER_CANCELLATION
+I received a product clearly intended for a different market.,PRODUCT_ISSUE
+I want to report unauthorised access to my account.,ACCOUNT_ISSUE
+The box arrived with the top completely open and items missing.,DELIVERY_ISSUE
+My item came with two right-handed components and no left-hand piece.,PRODUCT_ISSUE
+The estimate on my order page keeps extending every 24 hours.,ORDER_STATUS
+I want to know when the refund review committee will process my claim.,REFUND_REQUEST
+My refund of the initial deposit was not included in the final settlement.,REFUND_REQUEST
+How does your subscription billing cycle work?,GENERAL_INQUIRY
+I need to cancel an order that was placed using an expired voucher.,ORDER_CANCELLATION
+Do you offer any senior citizen discounts?,GENERAL_INQUIRY
+My account shows an order I did not place.,ACCOUNT_ISSUE
+The product fell apart after first use.,PRODUCT_ISSUE
+I want to request a refund for a purchase made using my account without my consent.,REFUND_REQUEST
+I ordered a week ago and have not received a single update email.,ORDER_STATUS
+I am getting a risk verification error that is blocking my payment.,PAYMENT_ISSUE
+I ordered something last week and I still see no movement.,ORDER_STATUS
+I want to report that the product emits an electromagnetic interference.,PRODUCT_ISSUE
+What are the terms for your affiliate or partner programme?,GENERAL_INQUIRY
+My first delivery was lost and the replacement has also not arrived.,DELIVERY_ISSUE
+The user interface on the product is completely different from the marketing materials.,PRODUCT_ISSUE
+Do you offer a price-lock guarantee after I add an item to my cart?,GENERAL_INQUIRY
+I want compensation because my perishable delivery arrived two days late.,DELIVERY_ISSUE
+The finish on the product is uneven.,PRODUCT_ISSUE
+Please help me cancel my order before my payment clears.,ORDER_CANCELLATION
+My account does not show the correct registered country.,ACCOUNT_ISSUE
+I need to update my phone number on my account.,ACCOUNT_ISSUE
+The app keeps showing me an error when I try to view my order details.,ORDER_STATUS
+I want a refund for a service that underperformed relative to the promise.,REFUND_REQUEST
+Please credit my refund back to the card I used for the purchase.,REFUND_REQUEST
+What is the process for leaving a seller review?,GENERAL_INQUIRY
+The item is missing the original brand packaging and warranty card.,PRODUCT_ISSUE
+My account dashboard does not reflect my current subscription status.,ACCOUNT_ISSUE
+Can you tell me if your platform is accessible to users with visual impairments?,GENERAL_INQUIRY
+I want to know if there is a minimum quantity for bulk orders.,GENERAL_INQUIRY
+My device microphone does not work at all despite being listed as a key feature.,PRODUCT_ISSUE
+I want to block the shipment of my current order because I changed my mind.,ORDER_CANCELLATION
+My package was scanned as delivered at a time I can prove I was at home.,DELIVERY_ISSUE
+How do I register my product for warranty?,GENERAL_INQUIRY
+I want to know why my item was delivered to the previous occupant.,DELIVERY_ISSUE
+I have been waiting for a delivery that was supposed to arrive yesterday.,DELIVERY_ISSUE
+Do you sell certified refurbished products?,GENERAL_INQUIRY
+My account is blocked because of a failed age verification step.,ACCOUNT_ISSUE
+I want to cancel my order but keep the loyalty points I earned.,ORDER_CANCELLATION
+My bank shows the charge in a currency I did not select.,PAYMENT_ISSUE
+I need a refund because the product specifications listed were factually incorrect.,REFUND_REQUEST
+My payment was processed in error and I want it reversed immediately.,PAYMENT_ISSUE
+My order total is incorrect and I want to cancel it.,ORDER_CANCELLATION
+The delivery receipt shows a signature that is not mine.,DELIVERY_ISSUE
+I need to end this order because it exceeds my approved budget.,ORDER_CANCELLATION
+I signed up but cannot log in with the same credentials.,ACCOUNT_ISSUE
+My refund arrived but the amount was wrong by a significant margin.,REFUND_REQUEST
+I ordered via the mobile site and there is no tracking option in my account.,ORDER_STATUS
+How do I apply a promo code at checkout?,GENERAL_INQUIRY
+I need help resetting my account because I changed my phone.,ACCOUNT_ISSUE
+The courier attempted delivery but I never got a note.,DELIVERY_ISSUE
+I returned the item in perfect condition and the refund is still not processed.,REFUND_REQUEST
+I want to report a suspicious invitation sent from my account to contacts.,ACCOUNT_ISSUE
+My auto-payment for the monthly subscription failed this month.,PAYMENT_ISSUE
+I want to know if you offer a trial period for your subscription service.,GENERAL_INQUIRY
+I need to revoke my order as soon as possible.,ORDER_CANCELLATION
+Do you donate a percentage of profits to charity?,GENERAL_INQUIRY
+Do you have a dedicated support line for business customers?,GENERAL_INQUIRY
+My parcel is being held at customs and I need guidance on clearing it.,DELIVERY_ISSUE
+I was charged a service fee I did not agree to.,PAYMENT_ISSUE
+My wallet was topped up but the balance has not updated.,PAYMENT_ISSUE
+My delivery was rescheduled without my consent three times.,DELIVERY_ISSUE
+I returned a faulty item and the refund never arrived even after six weeks.,REFUND_REQUEST
+I need to cancel my order because the gift recipient does not want it anymore.,ORDER_CANCELLATION
+Can I find your products in physical stores?,GENERAL_INQUIRY
+I want to report a product that has a broken internal frame.,PRODUCT_ISSUE
+I want to request a refund because the item was not fit for purpose.,REFUND_REQUEST
+My product has an abnormal power consumption compared to the specification.,PRODUCT_ISSUE
+My account preferences changed without my input.,ACCOUNT_ISSUE
+I received a product that was clearly a display model.,PRODUCT_ISSUE
+My refund was initiated but the funds never left your account according to my bank.,REFUND_REQUEST
+I need to know why my delivery was redirected to a pick-up point.,DELIVERY_ISSUE
+I need a refund because the product was discontinued after I paid for it.,REFUND_REQUEST
+I am no longer interested in receiving the item I ordered yesterday.,ORDER_CANCELLATION
+My order was placed a month ago and is still showing as open.,ORDER_STATUS
+I want to know if the payment failure caused any late fee to be applied.,PAYMENT_ISSUE
+I want to know if I can initiate a refund for a previous order from last quarter.,REFUND_REQUEST
+I want to change the name on my account.,ACCOUNT_ISSUE
+I need a refund for a service I never got to use because of technical issues.,REFUND_REQUEST
+I want to cancel and get a voucher credit instead of a cash refund.,ORDER_CANCELLATION
+I want to know if I can use my account while it is under review.,ACCOUNT_ISSUE
+I received a product with the wrong language settings hardcoded.,PRODUCT_ISSUE
+I want to call off this purchase because of a change in my circumstances.,ORDER_CANCELLATION
+My employer is not reimbursing the purchase so I need to cancel.,ORDER_CANCELLATION
+I would like my money back because the product was not as described.,REFUND_REQUEST
+I need a refund for a one-time charge that was supposed to be a trial.,REFUND_REQUEST
+I want to add a child account under my main profile.,ACCOUNT_ISSUE
+Can you tell me if returns are free for defective items?,GENERAL_INQUIRY
+I am concerned my order may have been lost in transit.,ORDER_STATUS
+Can I get a real-time location update on my order?,ORDER_STATUS
+My account is not showing my business address as a saved option.,ACCOUNT_ISSUE
+I want to know if product descriptions are written by the brand or your team.,GENERAL_INQUIRY
+My sister ordered for me but the update has stopped coming through.,ORDER_STATUS
+What is your exchange policy?,GENERAL_INQUIRY
+Can you tell me if your warranty service is managed in-house or by a third party?,GENERAL_INQUIRY
+How do I know if a promotion applies to my cart?,GENERAL_INQUIRY
+I want to know if I can share my account with a family member without giving them full access.,ACCOUNT_ISSUE
+I need a refund because the subscription service was never activated.,REFUND_REQUEST
+I want to know why the system did not apply my wallet balance to the payment.,PAYMENT_ISSUE
+My neighbor received my package by mistake.,DELIVERY_ISSUE
+The product I received has visible signs of previous use.,PRODUCT_ISSUE
+The courier app shows my address as unserviceable which is incorrect.,DELIVERY_ISSUE
+I need to terminate this order because the checkout did not reflect my saved preferences.,ORDER_CANCELLATION
+I want to know if there is a way to pay with a corporate voucher.,PAYMENT_ISSUE
+Do you have a customer charter that outlines the service standards I can expect?,GENERAL_INQUIRY
+Do you offer same-day delivery in my city?,GENERAL_INQUIRY
+I need a refund within 48 hours due to a financial urgency.,REFUND_REQUEST
+The design of the product does not match the preview I saw on the website.,PRODUCT_ISSUE
+The product volume control is broken right out of the box.,PRODUCT_ISSUE
+I want to request a refund for the entire cart I returned.,REFUND_REQUEST
+Do you offer an on-site visit for large product installations?,GENERAL_INQUIRY
+I no longer need the item and want to cancel the order.,ORDER_CANCELLATION
+I want to know why I am being asked to re-verify my account after years.,ACCOUNT_ISSUE
+I want to know if there is any cost to joining the loyalty programme.,GENERAL_INQUIRY
+I need to know the exact moment my card was charged for the last order.,PAYMENT_ISSUE
+I need to end this order because it was placed on the wrong platform.,ORDER_CANCELLATION
+My delivery was confirmed as attempted but no attempt was made.,DELIVERY_ISSUE
+What is the difference between a promotion code and a gift card?,GENERAL_INQUIRY
+I want to add a new bank account as my primary payment method.,PAYMENT_ISSUE
+The coupon I used was not properly deducted and I want a refund for the difference.,REFUND_REQUEST
+Can you tell me if there is a formal service recovery process?,GENERAL_INQUIRY
+My gift card refund credit is not showing up.,REFUND_REQUEST
+I want to know what happens to my data if I cancel my account.,GENERAL_INQUIRY
+My account has been deactivated and I need to reactivate it.,ACCOUNT_ISSUE
+My payment was rejected with error code 51 and I do not know what that means.,PAYMENT_ISSUE
+The product joints are so loose that it cannot hold its shape.,PRODUCT_ISSUE
+I would like a push notification for every status change on my order.,ORDER_STATUS
+Do you offer bulk purchasing options for businesses?,GENERAL_INQUIRY
+I want to know if the reviews on your platform are verified purchases.,GENERAL_INQUIRY
+I am requesting that my current order be voided.,ORDER_CANCELLATION
+I want to know how to unlock my account after multiple failed login attempts.,ACCOUNT_ISSUE
+My account is showing duplicate saved addresses.,ACCOUNT_ISSUE
+I want to know if product bundles offer a discount compared to individual items.,GENERAL_INQUIRY
+My promotional pricing is not reflected in the payment amount.,PAYMENT_ISSUE
+I want a refund because delivery took three times longer than promised.,REFUND_REQUEST
+What information do I need to provide when contacting support?,GENERAL_INQUIRY
+My account shows the item was returned but I still see no refund.,REFUND_REQUEST
+I need a summary of all payments made on my account in this financial year.,PAYMENT_ISSUE
+I no longer need this item so please cancel the order.,ORDER_CANCELLATION
+I want to report a product that failed a basic drop test from table height.,PRODUCT_ISSUE
+The courier app says my package was left at the front desk but reception has nothing.,DELIVERY_ISSUE
+The order tracker is not showing any new information.,ORDER_STATUS
+Can you tell me if there is an age restriction on any of your product categories?,GENERAL_INQUIRY
+I was told the item was out for delivery yesterday but it never arrived.,DELIVERY_ISSUE
+My order is about to enter dispatch and I need it cancelled urgently.,ORDER_CANCELLATION
+How do I provide feedback on the customer service I received?,GENERAL_INQUIRY
+My scheduled delivery did not happen and was not rescheduled.,DELIVERY_ISSUE
+I need an agent to review why my order has been held at dispatch.,ORDER_STATUS
+I want a full refund not a partial credit for the inconvenience I experienced.,REFUND_REQUEST
+My account shows I have never placed an order but I have several.,ACCOUNT_ISSUE
+I want to abandon this order before any shipping is arranged.,ORDER_CANCELLATION
+My package was refused by the courier company for delivery in my area.,DELIVERY_ISSUE
+My account was deactivated without any warning.,ACCOUNT_ISSUE
+My loyalty points disappeared from my account.,ACCOUNT_ISSUE
+My order shipped two weeks ago and tracking has not updated since the first day.,ORDER_STATUS
+I want to know the sender name that will appear on the package.,ORDER_STATUS
+My account PIN is not working.,ACCOUNT_ISSUE
+I need help because I was logged out during a purchase and lost my cart.,ACCOUNT_ISSUE
+I need to know the final billing date before my subscription renews.,PAYMENT_ISSUE
+I want an immediate refund because the product stopped working.,REFUND_REQUEST
+I want to report that my payment confirmation includes a charge for a cancelled item.,PAYMENT_ISSUE
+I want to escalate a repeated delivery failure to a senior team member.,DELIVERY_ISSUE
+I need a status update because my order total and item list look incorrect.,ORDER_STATUS
+I want to understand why I was charged for items I returned.,PAYMENT_ISSUE
+I am nervous about my order because I have had a bad experience before.,ORDER_STATUS
+I want to report that the product's measurement markings are incorrect.,PRODUCT_ISSUE
+My company card is not being accepted even though it is a valid Visa.,PAYMENT_ISSUE
+The photo proof of delivery shows a completely different location.,DELIVERY_ISSUE
+The lid on the item does not close properly.,PRODUCT_ISSUE
+The screen protector included with the product has air bubbles and scratches.,PRODUCT_ISSUE
+My device is not waterproof despite the IP67 rating shown on the listing.,PRODUCT_ISSUE
+I need help because I do not recognise the reference number on my bank statement.,PAYMENT_ISSUE
+I need to know the reference number for my current refund request.,REFUND_REQUEST
+I want to understand the status of my ongoing refund request.,REFUND_REQUEST
+I sent back the item within the allowed window and the refund has not come.,REFUND_REQUEST
+I have been waiting for my refund for over two weeks.,REFUND_REQUEST
+I need to report that my parcel was opened before it reached me.,DELIVERY_ISSUE
+I am following up on an order that is a week past its delivery estimate.,ORDER_STATUS
+My order number is showing as invalid on the tracking portal.,ORDER_STATUS
+Do you have an affiliate program for content creators?,GENERAL_INQUIRY
+My product is missing an accessory that was listed in the box contents.,PRODUCT_ISSUE
+What is the difference between standard and express shipping?,GENERAL_INQUIRY
+My parcel was delivered to a different apartment in my building.,DELIVERY_ISSUE
+My payment is showing as processing for over an hour.,PAYMENT_ISSUE
+I tried to cancel through the app but the cancel button is greyed out.,ORDER_CANCELLATION
+I need to remove a trusted device that was lost.,ACCOUNT_ISSUE
+My card is valid and has sufficient balance but payment keeps declining.,PAYMENT_ISSUE
+My order has been delayed and I would rather cancel it.,ORDER_CANCELLATION
+I need a fresh tracking link because the one in my email does not work.,ORDER_STATUS
+I need to report that the courier service is consistently failing in my region.,DELIVERY_ISSUE
+I cannot see my account rewards even though I completed qualifying purchases.,ACCOUNT_ISSUE
+I want to delete my account permanently.,ACCOUNT_ISSUE
+What is the estimated delivery date for my recent purchase?,ORDER_STATUS
+I ordered to my work address and the item went to my home instead.,DELIVERY_ISSUE
+I want to know why my account does not allow me to leave reviews.,ACCOUNT_ISSUE
+I cannot proceed past the payment page because of a technical error.,PAYMENT_ISSUE
+I purchased a gift that was not suitable and want to return it for a refund.,REFUND_REQUEST
+Has my order been dispatched?,ORDER_STATUS
+My subscription box has been arriving late every month for three months.,DELIVERY_ISSUE
+I want to know why my refund was automatically rejected.,REFUND_REQUEST
+My payment went through on my end but your system shows no order.,PAYMENT_ISSUE
+The delivery person marked the parcel as undeliverable without ringing the bell.,DELIVERY_ISSUE
+Is there a delay in my shipment?,ORDER_STATUS
+I want to know why my invoice is higher than my agreed subscription rate.,PAYMENT_ISSUE
+I want to report that the courier lied about delivery being attempted.,DELIVERY_ISSUE
+I want to request the deletion of my account data under privacy regulations.,ACCOUNT_ISSUE
+My payment link was forwarded to me but it shows already paid.,PAYMENT_ISSUE
+Could you tell me whether my order needs a signature on delivery?,ORDER_STATUS
+I want to prevent this order from going forward.,ORDER_CANCELLATION
+I want to know why I am still seeing old notifications in my account.,ACCOUNT_ISSUE
+I need to cancel an order that was submitted on the wrong account.,ORDER_CANCELLATION
+"Do you offer COD, meaning cash on delivery?",GENERAL_INQUIRY
+The product handle broke off during normal use.,PRODUCT_ISSUE
+I need to update my saved payment method.,PAYMENT_ISSUE
+I am locked out of my account.,ACCOUNT_ISSUE
+What is the difference between verified and unverified sellers?,GENERAL_INQUIRY
+I want to know why my account does not show the last login date.,ACCOUNT_ISSUE
+My product arrived wrapped in packaging material that left chemical stains.,PRODUCT_ISSUE
+I want to know why the terms I agreed to at sign-up are not visible in my account.,ACCOUNT_ISSUE
+"I do not want the product anymore, please cancel.",ORDER_CANCELLATION
+I need help because my account seems to be shared with another person.,ACCOUNT_ISSUE
+I want to understand your policy for dealing with counterfeit sellers.,GENERAL_INQUIRY
+I want to withdraw from the purchase I made earlier today.,ORDER_CANCELLATION
+I need to cancel this order because there is a price error.,ORDER_CANCELLATION
+I am eligible for a refund under the warranty but no one has helped me.,REFUND_REQUEST
+I want to cancel and wait for the new version of the product to be available.,ORDER_CANCELLATION
+I want to know why the payment screen froze at the confirmation stage.,PAYMENT_ISSUE
+My refund was split across two payments and I am still missing part of it.,REFUND_REQUEST
+Please cancel all items in my current order.,ORDER_CANCELLATION
+I want to understand what your resolution guarantee covers.,GENERAL_INQUIRY
+I need a cancellation confirmation number.,ORDER_CANCELLATION
+I want to know if my order is eligible for a priority queue.,ORDER_STATUS
+Do you have a mobile application?,GENERAL_INQUIRY
+I want to know why my package skipped the out-for-delivery stage.,DELIVERY_ISSUE
+How do I report a website security vulnerability?,GENERAL_INQUIRY
+My device connects but drops the connection every few seconds.,PRODUCT_ISSUE
+What happens to my account if I do not log in for a long time?,GENERAL_INQUIRY
+I want to verify that my delivery address is correct on my order.,ORDER_STATUS
+The tracking page shows no information at all.,ORDER_STATUS
+Please help me understand the current stage of my order in simple terms.,ORDER_STATUS
+I want to understand the currency conversion rate applied to my purchase.,PAYMENT_ISSUE
+My product stopped responding and shows no signs of powering on.,PRODUCT_ISSUE
+What is the process for verifying a product authenticity certificate?,GENERAL_INQUIRY
+My order arrived but the quantity is wrong.,ORDER_STATUS
+I want to know why my item was removed from the in-transit status.,ORDER_STATUS
+Can you tell me if products are tested before listing?,GENERAL_INQUIRY
+My account access was revoked when I changed countries.,ACCOUNT_ISSUE
+I want to know if there are restrictions on what items can be returned.,GENERAL_INQUIRY
+I want a refund because the item I ordered is no longer in production.,REFUND_REQUEST
+I see my order is at a local facility but no delivery is scheduled.,ORDER_STATUS
+I ordered a service that was never delivered and I need a full refund.,REFUND_REQUEST
+I need this order stopped because I placed it from the wrong address.,ORDER_CANCELLATION
+My parcel was handed to someone else in my household without permission.,DELIVERY_ISSUE
+Do you offer a satisfaction guarantee?,GENERAL_INQUIRY
+What does the extended warranty cover?,GENERAL_INQUIRY
+I want to know if my order requires any additional action from me.,ORDER_STATUS
+I want a refund for a service I was billed for during a free trial.,REFUND_REQUEST
+I want to escalate my refund because I have been waiting 45 days.,REFUND_REQUEST
+I want to call off my order because I changed my delivery preferences.,ORDER_CANCELLATION
+I have already returned the item twice and still not received a refund.,REFUND_REQUEST
+Please explain the current stage my order is in.,ORDER_STATUS
+I ordered two items but only one has shipped.,ORDER_STATUS
+My product's control panel labels have already worn off.,PRODUCT_ISSUE
+I need help because I accidentally made a payment twice.,PAYMENT_ISSUE
+I need to know the minimum time before an unused account is deactivated.,ACCOUNT_ISSUE
+What does out for delivery mean and when should I expect it?,ORDER_STATUS
+My order needs to be cancelled due to a business closure.,ORDER_CANCELLATION
+I never received the product and I want my money back.,REFUND_REQUEST
+I received the wrong model of the product I ordered.,PRODUCT_ISSUE
+I ordered the wrong model and want to cancel before it is packed.,ORDER_CANCELLATION
+I need to check whether my order is still being processed.,ORDER_STATUS
+The texture of the product is completely unlike the sample shown.,PRODUCT_ISSUE
+Can I use multiple discount codes on one order?,GENERAL_INQUIRY
+I have been told three times that my refund is being processed but nothing has happened.,REFUND_REQUEST
+Why does my order show as preparing for over 24 hours?,ORDER_STATUS
+I want to know if my payment was applied to the correct invoice.,PAYMENT_ISSUE
+The delivery company website says my order has not been received by them.,ORDER_STATUS
+The price was wrong when I purchased and I want a partial refund.,REFUND_REQUEST
+Can I place a backorder for an out-of-stock item?,GENERAL_INQUIRY
+I ordered something urgent and the delivery failed without any explanation.,DELIVERY_ISSUE
+The delivery driver left the package with a stranger instead of me.,DELIVERY_ISSUE
+I want to know if my parcel was damaged during transit.,DELIVERY_ISSUE
+I want an email alert the moment my order ships.,ORDER_STATUS
+The item was marketed as premium quality but it looks and feels cheap.,PRODUCT_ISSUE
+What is the best time to contact support for a quick resolution?,GENERAL_INQUIRY
+I want to withdraw my purchase before any packaging takes place.,ORDER_CANCELLATION
+The product parts are not interchangeable as advertised.,PRODUCT_ISSUE
+My subscription payment is overdue but I cannot update the card.,PAYMENT_ISSUE
+The courier text said they would arrive between 10 and 12 but came at 6 PM.,DELIVERY_ISSUE
+I need to cancel as the product listing was misleading.,ORDER_CANCELLATION
+I want to know if there is a payment limit per transaction on your platform.,PAYMENT_ISSUE
+I need help resolving a payment that shows as stuck in processing.,PAYMENT_ISSUE
+I need help because a fraudulent payment was made using my saved card.,PAYMENT_ISSUE
+I need to cancel a large order placed by my team by mistake.,ORDER_CANCELLATION
+I want an estimated hour of delivery for my order today.,ORDER_STATUS
+Do you have a community forum where customers can discuss products?,GENERAL_INQUIRY
+Can you tell me if delivery times change during public holidays?,GENERAL_INQUIRY
+Can someone manually check the status of my package?,ORDER_STATUS
+I want to know why my payment method shows as invalid even though it is active.,PAYMENT_ISSUE
+I ordered last Friday and I have not had a single email update.,ORDER_STATUS
+Please terminate my current order before it is shipped.,ORDER_CANCELLATION
+I never received a slip or any other indication that delivery was tried.,DELIVERY_ISSUE
+Can I request delivery notifications in a language other than English?,GENERAL_INQUIRY
+My refund was sent to the wrong account.,REFUND_REQUEST
+I want to know if I can get a refund despite not having the original packaging.,REFUND_REQUEST
+I want to know what the coverage area is for your express delivery.,GENERAL_INQUIRY
+I think someone else is logged into my account.,ACCOUNT_ISSUE
+Do you have an in-house customer support team or use a third party?,GENERAL_INQUIRY
+I want an alert when my order changes status.,ORDER_STATUS
+I see two orders in my history but only one seems active.,ORDER_STATUS
+I need an urgent update because I am not going to be home after tomorrow.,ORDER_STATUS
+The delivery agent did not bring my entire order.,DELIVERY_ISSUE
+The courier app says delivered but I have not received anything.,ORDER_STATUS
+I want to request a consolidated statement of all payments for this year.,PAYMENT_ISSUE
+Has anyone looked at my order recently?,ORDER_STATUS
+I want to report that the payment link you sent me is expired.,PAYMENT_ISSUE
+I want to terminate this order because I found the same product locally.,ORDER_CANCELLATION
+I received a crumpled and wet box that clearly was not handled properly.,DELIVERY_ISSUE
+My order status shows completed but I have not received anything.,ORDER_STATUS
+I am getting a message that my account does not exist.,ACCOUNT_ISSUE
+My product is not achieving the performance specifications listed.,PRODUCT_ISSUE
+I want to know if my order is being held at customs.,ORDER_STATUS
+The tracking link you emailed me shows an error.,ORDER_STATUS
+My account keeps getting flagged for unusual activity even though I am a regular user.,ACCOUNT_ISSUE
+I need to reconcile a payment that my finance team cannot find on your records.,PAYMENT_ISSUE
+I want to know if the price shown on the site includes all fees and taxes.,GENERAL_INQUIRY
+Do you offer any discounts for first-time buyers?,GENERAL_INQUIRY
+The delivery agent handed me someone else's package.,DELIVERY_ISSUE
+The courier picked up my parcel for a return but then delivered it back to me.,DELIVERY_ISSUE
+The EMI option I selected was not applied and I was charged full price.,PAYMENT_ISSUE
+I need to know if there is a maximum daily transaction limit on my account.,PAYMENT_ISSUE
+My account has been suspended and I did not violate any rules.,ACCOUNT_ISSUE
+My tracking link is sending me to a page that does not exist anymore.,ORDER_STATUS
+Can you resend the tracking information for my order?,ORDER_STATUS
+I want to understand how the new customer onboarding process works.,GENERAL_INQUIRY
+The product manual is in a language I do not understand.,PRODUCT_ISSUE
+My parcel was delivered to a lockbox that I cannot open.,DELIVERY_ISSUE
+I ordered a replacement part and I urgently need to know when it arrives.,ORDER_STATUS
+My bank shows a pending charge from your site but no order exists.,PAYMENT_ISSUE
+My order moved to shipped status briefly and then went back to processing.,ORDER_STATUS
+I need help because my account keeps reverting to default settings.,ACCOUNT_ISSUE
+My account credits are expiring sooner than the stated validity period.,ACCOUNT_ISSUE
+I cannot see my digital purchases in my account library.,ACCOUNT_ISSUE
+Can you explain how your buyer protection works?,GENERAL_INQUIRY
+I want to report that the product seam split the first time I used it.,PRODUCT_ISSUE
+I want to cancel this order because I changed the billing entity.,ORDER_CANCELLATION
+My product leaks and the description never mentioned this possibility.,PRODUCT_ISSUE
+How do I track a gift order?,GENERAL_INQUIRY
+I purchased insurance on the order and want to claim the refund through that.,REFUND_REQUEST
+The parcel I received belongs to someone with a completely different name.,DELIVERY_ISSUE
+I need to end this order because I found the item included in a bundle elsewhere.,ORDER_CANCELLATION
+My delivery was refused at the door by someone I do not know.,DELIVERY_ISSUE
+I want to know if there is a size guide for all product categories.,GENERAL_INQUIRY
+I ordered a priority item and it has been sitting in transit for a week.,ORDER_STATUS
+I want to report a product that emits a flicker at regular intervals.,PRODUCT_ISSUE
+I want to un-confirm my order that I placed a few minutes ago.,ORDER_CANCELLATION
+My parcel required a signature but was left without one.,DELIVERY_ISSUE
+I want to report that my payment did not trigger an order creation.,PAYMENT_ISSUE
+Can you tell me if there is a loyalty programme tier with dedicated account management?,GENERAL_INQUIRY
+I would like a human agent to look into my order status.,ORDER_STATUS
+The app shows my order status as awaiting pickup since yesterday.,ORDER_STATUS
+I want to know if there is a payment hold on my account.,PAYMENT_ISSUE
+My product is not connecting to the companion app as described.,PRODUCT_ISSUE
+My wallet balance was deducted but the transaction failed.,PAYMENT_ISSUE
+The fabric quality is nothing like the photos suggested.,PRODUCT_ISSUE
+I want to report that someone created an account using my email without my consent.,ACCOUNT_ISSUE
+My payment receipt shows the wrong item description.,PAYMENT_ISSUE
+Where is my order?,ORDER_STATUS
+I need to know why my account was charged during a promotion that was supposed to be free.,PAYMENT_ISSUE
+Can I request a manual for a product I already own?,GENERAL_INQUIRY
+How do I know if a product review is genuine?,GENERAL_INQUIRY
+I need to terminate this order because I want to upgrade to a newer version.,ORDER_CANCELLATION
+I want to know the last known location of my shipment.,ORDER_STATUS
+I need help accessing a parcel locker where my delivery was placed.,DELIVERY_ISSUE
+Please abort my order because I found it at a local store today.,ORDER_CANCELLATION
+I need to know why my payment is being routed through a third party.,PAYMENT_ISSUE
+Can I buy spare parts for a product I already own?,GENERAL_INQUIRY
+I received a product with the return sticker still on it.,PRODUCT_ISSUE
+I want to know if there is any way to expedite my current order.,ORDER_STATUS
+My parcel was returned to the seller when I was only away for two hours.,DELIVERY_ISSUE
+I want to stop this shipment because I have moved addresses.,ORDER_CANCELLATION
+I want to know if there is a way to preview product quality before purchasing.,GENERAL_INQUIRY
+I would like a partial refund because the item I received was incomplete.,REFUND_REQUEST
+My product's key button became stuck immediately after first use.,PRODUCT_ISSUE
+I want to know why my international parcel is taking so long to clear.,DELIVERY_ISSUE
+I want to know the refund timeline once my return reaches the warehouse.,REFUND_REQUEST
+Please check if there is an issue with the courier that is affecting my delivery.,ORDER_STATUS
+Please cancel my order because the product was discontinued after I ordered.,ORDER_CANCELLATION
+My company wants to pay via bank transfer but the option is not available.,PAYMENT_ISSUE
+I received a product that has been used and smells of perfume.,PRODUCT_ISSUE
+Is my order going to arrive on time for the event I need it for?,ORDER_STATUS
+I did not receive the verification email when I signed up.,ACCOUNT_ISSUE
+I want to know why my refund claim is listed as under review.,REFUND_REQUEST
+I need to know who signed for my package because it was not me.,DELIVERY_ISSUE
+I need to know the date my order was handed to the courier.,ORDER_STATUS
+What is the difference between expedited and overnight shipping?,GENERAL_INQUIRY
+My order was lost in transit and I want a full refund.,REFUND_REQUEST
+My device's power button is recessed so deeply it cannot be pressed.,PRODUCT_ISSUE
+Please check whether my order has been assigned to a courier yet.,ORDER_STATUS
+My account was used to send messages I did not write.,ACCOUNT_ISSUE
+I need help because I cannot see the two-factor authentication setting in my account.,ACCOUNT_ISSUE
+Can you tell me the process for updating your registered delivery address?,GENERAL_INQUIRY
+I need to report that my billing address change is causing payment failures.,PAYMENT_ISSUE
+Is there any update on the shipment of my order?,ORDER_STATUS
+I want to know why there is a charge I do not recognise on my account.,PAYMENT_ISSUE
+The product is not functioning as described.,PRODUCT_ISSUE
+The delivery note says mailbox but I do not have a mailbox at my address.,DELIVERY_ISSUE
+I cannot log in because I no longer have access to the email I registered with.,ACCOUNT_ISSUE
+I want an immediate reversal of charges because I did not authorise this purchase.,REFUND_REQUEST
+I want to know when my account was last accessed.,ACCOUNT_ISSUE
+My wallet inside my account has an incorrect balance.,ACCOUNT_ISSUE
+My product is producing heat in an area that is not supposed to generate heat.,PRODUCT_ISSUE
+I want to report a product that has an internal crack not visible at first glance.,PRODUCT_ISSUE
+I see a foreign transaction fee that should not apply to this purchase.,PAYMENT_ISSUE
+I need to know the name of the driver who attempted my delivery.,DELIVERY_ISSUE
+I want a human to manually check whether my order is progressing.,ORDER_STATUS
+My account was used to place an order I did not make.,ACCOUNT_ISSUE
+I did not receive a payment confirmation for a transaction made yesterday.,PAYMENT_ISSUE
+The stitching on the item came apart almost immediately.,PRODUCT_ISSUE
+I need help because my account does not support the font size I selected.,ACCOUNT_ISSUE
+I need to recover an account that was linked to a lost phone number.,ACCOUNT_ISSUE
+The paint on the product is peeling off after one wash.,PRODUCT_ISSUE
+I want to report that the payment gateway asked me to re-enter my card details multiple times.,PAYMENT_ISSUE
+My order reached the nearest hub two days ago and has not moved further.,ORDER_STATUS
+I want to cancel just the item that is on backorder in my order.,ORDER_CANCELLATION
+I want to know why my account activity log shows logins I did not make.,ACCOUNT_ISSUE
+I want a full refund because I was given incorrect product information at the time of purchase.,REFUND_REQUEST
+My tracking event shows the parcel scanned at a hub three days ago with nothing since.,ORDER_STATUS
+Can I pause my subscription instead of cancelling it?,GENERAL_INQUIRY
+I want to know if I can get a refund for a gift purchased by someone else.,REFUND_REQUEST
+I want this order voided completely.,ORDER_CANCELLATION
+I want to know if your platform has been audited for data security.,GENERAL_INQUIRY
+I changed my mind within 24 hours and I want to cancel and get a refund.,REFUND_REQUEST
+I want to know if my account data is shared with third parties.,ACCOUNT_ISSUE
+The item came without the serial number sticker which I need for warranty.,PRODUCT_ISSUE
+The leather on the item started cracking within a week.,PRODUCT_ISSUE
+Can I request a specific agent when contacting support?,GENERAL_INQUIRY
+I want to regain access to an account I have not used in over a year.,ACCOUNT_ISSUE
+I want to know why the payment method verification is taking more than 24 hours.,PAYMENT_ISSUE
+I want to know why my payment was rejected due to velocity checks.,PAYMENT_ISSUE
+I need help because my account went into read-only mode after a suspected breach.,ACCOUNT_ISSUE
+I want to know why the payment gateway listed a different merchant name.,PAYMENT_ISSUE
+My item came with an incorrect language label for the market I ordered from.,PRODUCT_ISSUE
+My product's key functionality is hidden behind a paywall that was not disclosed.,PRODUCT_ISSUE
+My order arrived at an unexpected time and I could not receive it.,DELIVERY_ISSUE
+I want to understand what data you hold about my account.,ACCOUNT_ISSUE
+I would like confirmation that my order will arrive this week.,ORDER_STATUS
+My order is marked as sent but the courier has not received it.,ORDER_STATUS
+The item requires batteries that are not included and were not mentioned.,PRODUCT_ISSUE
+I want to know why my parcel was left in an unsecured location.,DELIVERY_ISSUE
+I need to halt my order immediately because of a personal emergency.,ORDER_CANCELLATION
+I need to know the name of the payment acquirer processing my transactions.,PAYMENT_ISSUE
+Please tell me whether my order is still active.,ORDER_STATUS
+"My package was handed to a neighbour without my permission, is that normal?",ORDER_STATUS
+I am wondering if my order has been lost because tracking is not updating.,ORDER_STATUS
+I want to know why my referral rewards are not showing in my account.,ACCOUNT_ISSUE
+The product texture is rough when it is listed as smooth.,PRODUCT_ISSUE
+The product emits a sound that is not mentioned in the documentation.,PRODUCT_ISSUE
+I want to know if my order is currently on a vehicle for delivery.,ORDER_STATUS
+I was asked to pay again for an order I already paid for.,PAYMENT_ISSUE
+My account has been hacked and I need immediate assistance to secure it.,ACCOUNT_ISSUE
+I need help tracking the status of my refund.,REFUND_REQUEST
+Please send the refund confirmation email again because I did not receive it.,REFUND_REQUEST
+How do I opt out of targeted advertising?,GENERAL_INQUIRY
+I want to review the login history of my account.,ACCOUNT_ISSUE
+I received a product that lacks the promised accessories.,PRODUCT_ISSUE
+I want to know if there is any limit on the number of items I can return.,GENERAL_INQUIRY
+I want to understand the exact breakdown of my latest invoice.,PAYMENT_ISSUE
+I need help because my payment failed after I entered the OTP correctly.,PAYMENT_ISSUE
+Can you tell me the steps to close my account and ensure data deletion?,GENERAL_INQUIRY
+I need a refund because the product was marketed for a use it cannot perform.,REFUND_REQUEST
+I ordered for someone and they said they do not want it.,ORDER_CANCELLATION
+The package exterior was fine but the item inside is broken.,DELIVERY_ISSUE
+I need to track two separate orders that were placed together.,ORDER_STATUS
+What courier is handling my delivery?,ORDER_STATUS
+The product has a strange smell that was not mentioned anywhere.,PRODUCT_ISSUE
+I want to know if I need to be home for the delivery.,ORDER_STATUS
+Do you support multi-currency wallets on the platform?,GENERAL_INQUIRY
+I want to know when my order last changed status.,ORDER_STATUS
+I am getting a session expired message every few minutes.,ACCOUNT_ISSUE
+I need a full refund including all associated fees for the failed service.,REFUND_REQUEST
+Can you tell me if your platform stores my payment details securely?,GENERAL_INQUIRY
+What is the best channel to reach customer support quickly?,GENERAL_INQUIRY
+I want to know if my order has been held due to an address issue.,ORDER_STATUS
+My refund has been in pending status for three billing cycles.,REFUND_REQUEST
+Can you tell me the process for formally withdrawing consent from marketing messages?,GENERAL_INQUIRY
+My payment receipt shows a different amount than what was deducted.,PAYMENT_ISSUE
+I cancelled my order before it shipped but the refund is not there.,REFUND_REQUEST
+I want to understand the difference between confirmed and processing status.,ORDER_STATUS
+Why is my order not showing in my account anymore?,ORDER_STATUS
+My order has been with the courier for five days with no delivery.,ORDER_STATUS
+I want to report a delivery driver for unprofessional behaviour.,DELIVERY_ISSUE
+My account region setting keeps resetting after each login.,ACCOUNT_ISSUE
+I want to know how to manage the devices connected to my account.,ACCOUNT_ISSUE
+I requested a specific delivery slot and the courier came at a different time.,DELIVERY_ISSUE
+I need my refund processed before the end of the month for accounting purposes.,REFUND_REQUEST
+I want an independent verification of whether my order is in transit.,ORDER_STATUS
+My package was late and the contents had spoiled.,DELIVERY_ISSUE
+I need help accessing my account after a device change.,ACCOUNT_ISSUE
+I am unable to unsubscribe from emails through my account settings.,ACCOUNT_ISSUE
+My bank says the merchant name on the charge does not match your company.,PAYMENT_ISSUE
+I want to deactivate notifications from within my account.,ACCOUNT_ISSUE
+How can I find out about the origin of the products you sell?,GENERAL_INQUIRY
+How do I request a price adjustment after a sale starts?,GENERAL_INQUIRY
+I realised the product is not compatible with what I own and want to cancel.,ORDER_CANCELLATION
+The warranty seal on the product is already broken.,PRODUCT_ISSUE
+I want to cancel immediately because I saw a defect in the product images.,ORDER_CANCELLATION
+My delivery was redirected without my knowledge to a pick-up point far away.,DELIVERY_ISSUE
+I ordered a large but received a small.,PRODUCT_ISSUE
+Do you offer an introductory training or walkthrough for new platform features?,GENERAL_INQUIRY
+I want to terminate this order because I am going to buy it at a physical store.,ORDER_CANCELLATION
+"My order page shows an estimated delivery range of two weeks, which seems too long.",ORDER_STATUS
+Can you tell me if there is a way to browse products by ethical sourcing standards?,GENERAL_INQUIRY
+I need a refund for a product with a registration code that is already expired.,REFUND_REQUEST
+I need to end this order because I now have a corporate purchasing agreement.,ORDER_CANCELLATION
+My account is flagged as fraudulent but I am a genuine customer.,ACCOUNT_ISSUE
+I am just checking whether everything is on schedule with my order.,ORDER_STATUS
+What is the policy for returning digital products?,GENERAL_INQUIRY
+My order status says in transit but the tracker shows no movement since Monday.,ORDER_STATUS
+I want to stop this purchase before it is too late.,ORDER_CANCELLATION
+I need to cancel an order because I found a better price elsewhere.,ORDER_CANCELLATION
+My order status shows an error code that I do not understand.,ORDER_STATUS
+I need to know the number of delivery attempts the courier will make.,ORDER_STATUS
+My account was merged with someone else's by mistake.,ACCOUNT_ISSUE
+My profile is incomplete even after I saved all the required fields.,ACCOUNT_ISSUE
+How do I know when a product is back in stock?,GENERAL_INQUIRY
+My refund was processed but then reversed the next day without explanation.,REFUND_REQUEST
+My refund was partially credited but the full amount has not arrived.,REFUND_REQUEST
+I want to know why my invoice amount changed between viewing and confirming.,PAYMENT_ISSUE
+I am unable to verify my identity to access my account.,ACCOUNT_ISSUE
+I want to know if I can link my business and personal accounts.,ACCOUNT_ISSUE
+I keep getting an incorrect password error even with the right credentials.,ACCOUNT_ISSUE
+The product is not compatible with the other devices I own as described.,PRODUCT_ISSUE
+The electronic device I bought started overheating immediately.,PRODUCT_ISSUE
+The PayPal payment went through but no order was created.,PAYMENT_ISSUE
+I received a parcel that was addressed to a previous resident.,DELIVERY_ISSUE
+Could I get an SMS update on my delivery?,ORDER_STATUS
+The product I received is visibly older than the manufacturing date on the box.,PRODUCT_ISSUE
+I want a receipt for a payment I made last week.,PAYMENT_ISSUE
+My refund claim was closed without being resolved.,REFUND_REQUEST
+My package has been out for delivery for two days with no sign of arrival.,DELIVERY_ISSUE
+How do I know if my area is covered for express delivery?,GENERAL_INQUIRY
+I want to understand the dispute resolution process for marketplace orders.,GENERAL_INQUIRY
+I want a refund for a purchase that was made when my account was hacked.,REFUND_REQUEST
+I want to know if I can get a refund without returning the damaged item.,REFUND_REQUEST
+I want to cancel my bulk order because the quantity was incorrect.,ORDER_CANCELLATION
+I never received a shipping confirmation even though payment was taken.,ORDER_STATUS
+I want to know why my item was transferred between multiple couriers.,DELIVERY_ISSUE
+I cannot log in with my Google account anymore.,ACCOUNT_ISSUE
+I want to know why my account profile image was removed.,ACCOUNT_ISSUE
+I want to understand how the product recommendation algorithm works.,GENERAL_INQUIRY
+My parcel was left on a doorstep in a public hallway and is now missing.,DELIVERY_ISSUE
+My order confirmation email does not have a tracking link.,ORDER_STATUS
+I need to report that two separate charges appeared for the same item.,PAYMENT_ISSUE
+I need my pending order stopped and all charges reversed.,ORDER_CANCELLATION
+Can you explain what the best-seller badge means on a product listing?,GENERAL_INQUIRY
+My account credits were removed during a migration with no explanation.,ACCOUNT_ISSUE
+What is the warranty period for your products?,GENERAL_INQUIRY
+I want to dissolve this purchase before the packing stage.,ORDER_CANCELLATION
+I received an item with a broken seal which suggests it was returned before.,PRODUCT_ISSUE
+I ordered express delivery and the item arrived via standard shipping.,DELIVERY_ISSUE
+I am trying to add an item to favourites but my account throws an error.,ACCOUNT_ISSUE
+My bank flagged a charge from your company as suspicious.,PAYMENT_ISSUE
+I want to cancel because the item is now available cheaper somewhere else.,ORDER_CANCELLATION
+The product has a hairline crack that I noticed right after unboxing.,PRODUCT_ISSUE
+Do you have a whitelist programme for verified shoppers?,GENERAL_INQUIRY
+I want to call off the purchase I made using the wrong card.,ORDER_CANCELLATION
+The product image on the site was misleading.,PRODUCT_ISSUE
+I am requesting a refund because the seller misrepresented the product condition.,REFUND_REQUEST
+What is the policy on price changes after I place an order?,GENERAL_INQUIRY
+My device keeps restarting on its own which makes it unusable.,PRODUCT_ISSUE
+I need to know if payment by check is accepted.,PAYMENT_ISSUE
+I need to cancel a custom order that has not entered production yet.,ORDER_CANCELLATION
+I need to give someone access to collect my parcel and want to verify status.,ORDER_STATUS
+My refund is long overdue and I will escalate this to a consumer forum if necessary.,REFUND_REQUEST
+Can you tell me about the environmental certifications your products have?,GENERAL_INQUIRY
+I cannot remove old delivery addresses from my account.,ACCOUNT_ISSUE
+I want to know the last moment I can cancel without a fee.,ORDER_CANCELLATION
+Can you tell me if there are any exclusive benefits for long-term customers?,GENERAL_INQUIRY
+Could you provide the waybill number for my shipment?,ORDER_STATUS
+My account shows activity I did not perform.,ACCOUNT_ISSUE
+I want to know if there is a problem with the payment processor right now.,PAYMENT_ISSUE
+I want to know if there is a loyalty tier system and how to progress through it.,GENERAL_INQUIRY
+I received a duplicate of a cheaper item when I ordered a premium one.,PRODUCT_ISSUE
+I want a refund of the processing fee charged to me.,PAYMENT_ISSUE
+I want to know why the courier company changed without any notice.,DELIVERY_ISSUE
+I ordered with premium delivery and received standard service.,DELIVERY_ISSUE
+Can you share the tracking details for my order?,ORDER_STATUS
+I want to know if the refund will appear as the same transaction on my statement.,REFUND_REQUEST
+I ordered for someone in another city and they say nothing arrived.,DELIVERY_ISSUE
+How do I provide constructive product feedback to your team?,GENERAL_INQUIRY
+My delivery estimate disappeared from the order page suddenly.,ORDER_STATUS
+I want to report that the product coating contains a substance not listed in the ingredients.,PRODUCT_ISSUE
+I need to cancel an order that my child placed on my account without my knowledge.,ORDER_CANCELLATION
+I need my order cancelled because I want to pay using a different method.,ORDER_CANCELLATION
+Do you provide assembly or setup services for large items?,GENERAL_INQUIRY
+I want to stop processing my order because I no longer trust the seller.,ORDER_CANCELLATION
+My two-factor authentication is not sending the code.,ACCOUNT_ISSUE
+The package was left in the rain and the contents are ruined.,DELIVERY_ISSUE
+I need to deactivate my account temporarily.,ACCOUNT_ISSUE
+I want to cancel and rebook once a sale starts.,ORDER_CANCELLATION
+I need proof of delivery because there is a dispute about whether I received the item.,DELIVERY_ISSUE
+Please process my refund without requiring me to call again.,REFUND_REQUEST
+Do you have a programme for returning and recycling old products?,GENERAL_INQUIRY
+How do I find out about product compatibility before purchasing?,GENERAL_INQUIRY
+I need to settle an outstanding invoice before my account is suspended.,PAYMENT_ISSUE
+I want a refund for a product that caused an allergic reaction.,REFUND_REQUEST
+How do I know if a product is genuine?,GENERAL_INQUIRY
+I received a product that is clearly a different brand than listed.,PRODUCT_ISSUE
+I want to report a product that generates an audible buzz during normal operation.,PRODUCT_ISSUE
+The switch on the product is stuck and will not move.,PRODUCT_ISSUE
+I need to report that the delivery photo proof shows the wrong door.,DELIVERY_ISSUE
+I need to know if there are known courier delays in my region.,ORDER_STATUS
+I want to know if the payment failure affected my loyalty points.,PAYMENT_ISSUE
+I want to know if your site uses end-to-end encryption for transactions.,GENERAL_INQUIRY
+I want to know why my wallet reload failed.,PAYMENT_ISSUE
+What does the status shipped label mean exactly?,ORDER_STATUS
+My refund was rejected but I do not understand the reason.,REFUND_REQUEST
+My delivery was rescheduled to a date I cannot receive it.,DELIVERY_ISSUE
+I want to know why the courier company does not deliver to my area.,DELIVERY_ISSUE
+I want to report that the product lens is scratched out of the box.,PRODUCT_ISSUE
+My return was accepted but the refund is nowhere to be seen.,REFUND_REQUEST
+I tried to pay but I keep getting a payment error.,PAYMENT_ISSUE
+My cashback offer was not applied even though I paid with the eligible card.,PAYMENT_ISSUE
+I want to escalate a delivery that has failed twice.,DELIVERY_ISSUE
+I want to know why my account was flagged.,ACCOUNT_ISSUE
+My delivery was refused by the building security without my knowledge.,DELIVERY_ISSUE
+Can you tell me if there are any restrictions on using promo codes?,GENERAL_INQUIRY
+Can I order a product that is currently listed as discontinued?,GENERAL_INQUIRY
+I want to know if there is a free tier of service for occasional shoppers.,GENERAL_INQUIRY
+The shop says shipped but the carrier site shows nothing.,ORDER_STATUS
+Do you sell gift cards?,GENERAL_INQUIRY
+How do I know if the product I am looking at is on sale?,GENERAL_INQUIRY
+How do I report a website bug or error?,GENERAL_INQUIRY
+I need to cancel an order placed with the wrong quantity.,ORDER_CANCELLATION
+I want to know if the courier has my correct contact number.,DELIVERY_ISSUE
+I need to cancel an entire order and rebook with a corporate billing address.,ORDER_CANCELLATION
+My account was deactivated during a dispute that has since been resolved.,ACCOUNT_ISSUE
+Do you have a referral program?,GENERAL_INQUIRY
+I received the wrong item in my delivery.,DELIVERY_ISSUE
+Do you have a feedback form for general suggestions?,GENERAL_INQUIRY
+I want to report a product that failed within hours of unboxing.,PRODUCT_ISSUE
+I want to understand your policy for products purchased during a flash sale.,GENERAL_INQUIRY
+"My product has condensation inside the display, which is a defect.",PRODUCT_ISSUE
+I want to cancel my order and choose a different payment method.,ORDER_CANCELLATION
+The item I got does not match the description on the website.,PRODUCT_ISSUE
+I want to understand why my order is taking longer than the estimate.,ORDER_STATUS
+My delivery of a bulky item was refused by the courier without explanation.,DELIVERY_ISSUE
+My product arrived with condensation inside the packaging suggesting improper storage.,PRODUCT_ISSUE
+I want to know why the courier took my parcel back after showing up.,DELIVERY_ISSUE
+My promotional pricing expired and I was reverted to full price without notice.,PAYMENT_ISSUE
+I need to report that I was charged a cancellation fee I was not warned about.,PAYMENT_ISSUE
+My order status says awaiting stock which I did not expect at time of purchase.,ORDER_STATUS
+My shipment has been in transit for more than a week without movement.,ORDER_STATUS
+The hardware included is not suitable for the installation.,PRODUCT_ISSUE
+My payment was refunded but then charged again without explanation.,PAYMENT_ISSUE
+I need to cancel an order placed in someone else's name on my account.,ORDER_CANCELLATION
+I need a payment receipt showing the GST amount separately.,PAYMENT_ISSUE
+I want to know why my account was merged with a business account I did not create.,ACCOUNT_ISSUE
+I want to know if I can reopen a closed account.,ACCOUNT_ISSUE
+My order page keeps timing out when I try to view the latest status.,ORDER_STATUS
+I received a product that is structurally unstable.,PRODUCT_ISSUE
+The tracking shows my item is at a facility that is not near my address.,ORDER_STATUS
+The item is missing a critical component listed on the box.,PRODUCT_ISSUE
+I want to report that the product has a battery that cannot be removed safely.,PRODUCT_ISSUE
+Do you have a helpline number I can call?,GENERAL_INQUIRY
+I want to know if there is a recall on the product I received.,PRODUCT_ISSUE
+My delivery estimate was updated to a date three weeks away.,ORDER_STATUS
+Please cancel my order because the retailer in my town has the same item.,ORDER_CANCELLATION
+I want to know if there is a live order tracking map available.,GENERAL_INQUIRY
+I ordered too many units and want to cancel the extras.,ORDER_CANCELLATION
+I want a refund for a service that was cancelled by your company.,REFUND_REQUEST
+I need to report that the courier service is consistently unreliable for my area.,DELIVERY_ISSUE
+My card was declined after I confirmed the order so please cancel.,ORDER_CANCELLATION
+I cannot change the billing email on my account.,ACCOUNT_ISSUE
+My product's charging port is defective and does not hold a cable.,PRODUCT_ISSUE
+I cannot access my account from a new device.,ACCOUNT_ISSUE
+My package left the facility three days ago but tracking has not updated.,ORDER_STATUS
+My refund was sent to an account that no longer exists.,REFUND_REQUEST
+I want to report a product that has gaps in the outer casing.,PRODUCT_ISSUE
+What is the minimum order value for free delivery?,GENERAL_INQUIRY
+My account notification preferences keep resetting.,ACCOUNT_ISSUE
+The product smells like chemicals and I am concerned about safety.,PRODUCT_ISSUE
+My order confirmation says standard shipping but I paid for express.,ORDER_STATUS
+I want to know if the support team can initiate a return on my behalf.,GENERAL_INQUIRY
+I want to know if my order has been shipped yet.,ORDER_STATUS
+How long does it take to process a return?,GENERAL_INQUIRY
+My device speaker is producing distorted sound from day one.,PRODUCT_ISSUE
+My delivery was sent back because the driver could not find parking.,DELIVERY_ISSUE
+Please cancel my order and ensure no charge is applied.,ORDER_CANCELLATION
+I want to know why the gift card balance in my account went to zero overnight.,ACCOUNT_ISSUE
+My coupon code reduced the price but I was still charged the original amount.,PAYMENT_ISSUE
+Can I request a price match if I find a cheaper option elsewhere?,GENERAL_INQUIRY
+What is the best way to reach a senior support agent?,GENERAL_INQUIRY
+I want to report a product that failed within the warranty period.,PRODUCT_ISSUE
+I want to know if there is a way to view who has access to my shared account.,ACCOUNT_ISSUE
+I want to claim a refund under your return policy.,REFUND_REQUEST
+I need a refund because the service I bought is not available in my region.,REFUND_REQUEST
+I want to discontinue this order placed by mistake.,ORDER_CANCELLATION
+The refund confirmation email was never sent to me.,REFUND_REQUEST
+I was home all day and nobody knocked on my door for delivery.,DELIVERY_ISSUE
+I want to know if my order is being held at a warehouse.,ORDER_STATUS
+My order reached a local sorting centre but nothing has happened since.,ORDER_STATUS
+I want to cancel just one item from a multi-item order.,ORDER_CANCELLATION
+I keep refreshing the tracking page but nothing changes.,ORDER_STATUS
+I need to revoke my order placed in error.,ORDER_CANCELLATION
+The power adapter included with the product does not work.,PRODUCT_ISSUE
+I need to report a product that is causing an allergic reaction.,PRODUCT_ISSUE
+I want to request a refund for a subscription that auto-renewed without prior notice.,REFUND_REQUEST
+Do you have a service-level agreement for customer support response times?,GENERAL_INQUIRY
+I want to know if the item I ordered is still available for dispatch.,ORDER_STATUS
+I have a screenshot proving the double charge and I need a resolution.,PAYMENT_ISSUE
+My account homepage is showing another person's recommendations.,ACCOUNT_ISSUE
+I want my order cancelled and do not want a replacement.,ORDER_CANCELLATION
+The return label you sent me had an error and the item came back to me.,REFUND_REQUEST
+I need to report that my payment details may have been compromised.,PAYMENT_ISSUE
+I am very frustrated that my refund has been delayed repeatedly.,REFUND_REQUEST
+I see that my order is in transit but no further details are available.,ORDER_STATUS
+I want to rescind my order placed on the weekend.,ORDER_CANCELLATION
+I placed my order a week ago and there is still no update.,ORDER_STATUS
+I want to change the language settings in my account.,ACCOUNT_ISSUE
+The screen calibration on the device is completely off.,PRODUCT_ISSUE
+My account notification frequency settings are being ignored.,ACCOUNT_ISSUE
+Please initiate a fresh refund request since the original one seems to have failed.,REFUND_REQUEST
+My account security settings keep reverting.,ACCOUNT_ISSUE
+I cannot link my new bank account for direct debit.,PAYMENT_ISSUE
+The product arrived without any safety instructions.,PRODUCT_ISSUE
+Do you offer any compensation for delayed deliveries?,GENERAL_INQUIRY
+Do you charge for returns?,GENERAL_INQUIRY
+I want to know if there is a problem with my delivery address holding up my order.,ORDER_STATUS
+My delivery was delayed due to weather but I need an update on the new date.,DELIVERY_ISSUE
+I need a refund because the hardware upgrade I purchased was incompatible.,REFUND_REQUEST
+I want to know the name of the facility currently holding my parcel.,ORDER_STATUS
+The product is too fragile for normal use and breaks very easily.,PRODUCT_ISSUE
+I want to report a product that cannot be charged with the included cable.,PRODUCT_ISSUE
+I cannot view my payment history in the app.,PAYMENT_ISSUE
+My package was thrown over the fence and some items broke.,DELIVERY_ISSUE
+My account does not load on the web version even though the app works.,ACCOUNT_ISSUE
+I want to merge two accounts I created with different emails.,ACCOUNT_ISSUE
+My delivery receipt does not match the items I received.,DELIVERY_ISSUE
+I need to cancel my order because I bought the same item in a physical store.,ORDER_CANCELLATION
+I need to cancel the order because delivery charges were added after I confirmed.,ORDER_CANCELLATION
+I want to exit this order immediately.,ORDER_CANCELLATION
+I want to withdraw my order before it reaches the shipping stage.,ORDER_CANCELLATION
+I want to know if there is a way to track my annual spending on your platform.,GENERAL_INQUIRY
+Please provide an update on when my item will be delivered.,ORDER_STATUS
+I am curious whether my order will come in original brand packaging.,ORDER_STATUS
+I need to know if the refund will come back to the same card I used.,REFUND_REQUEST
+My delivery never made it past the local sorting hub.,DELIVERY_ISSUE
+Do you have an accessibility guide for shopping on your platform?,GENERAL_INQUIRY
+My account is showing I am not subscribed even though I paid.,ACCOUNT_ISSUE
+What payment methods do you accept?,GENERAL_INQUIRY
+Do you offer a subscription trial that I can cancel at any time?,GENERAL_INQUIRY
+The delivery label shows my name but a different street.,DELIVERY_ISSUE
+I want to find out if the courier has picked up my parcel yet.,ORDER_STATUS
+How do I subscribe to your newsletter?,GENERAL_INQUIRY
+I want to understand the difference between your basic and advanced membership.,GENERAL_INQUIRY
+I ordered a kit but only one piece was included in the box.,PRODUCT_ISSUE
+I tried to cancel but got an error message saying the order cannot be modified.,ORDER_CANCELLATION
+I never gave permission to leave my parcel unattended outside.,DELIVERY_ISSUE
+Please initiate a refund for the damaged goods I sent back.,REFUND_REQUEST
+The partial payment option is not working in my checkout.,PAYMENT_ISSUE
+My device has a pixel defect that covers a significant area of the screen.,PRODUCT_ISSUE
+I want to understand the difference between your two shipping tiers.,GENERAL_INQUIRY
+My product has an incorrect model number compared to the listing.,PRODUCT_ISSUE
+I want to exit this purchase before dispatch because delivery charges were added.,ORDER_CANCELLATION
+I am having trouble verifying my payment card for the account.,PAYMENT_ISSUE
+Do you offer a branded delivery experience for corporate clients?,GENERAL_INQUIRY
+What is your policy regarding data privacy?,GENERAL_INQUIRY
+I believe I was overcharged and would like this reviewed.,PAYMENT_ISSUE
+My order arrived three weeks late.,DELIVERY_ISSUE
+My delivery never came and I lost a full day waiting.,DELIVERY_ISSUE
+I want to understand what happens if no one is home when my order arrives.,ORDER_STATUS
+I need a tracking number for my purchase.,ORDER_STATUS
+Please void my order placed a few minutes ago.,ORDER_CANCELLATION
+What is the purpose of the waitlist feature for products?,GENERAL_INQUIRY
+I want to know if your platform supports multiple shipping addresses on one account.,GENERAL_INQUIRY
+I cannot see the payment confirmation page after completing checkout.,PAYMENT_ISSUE
+I want to call off my order for personal reasons.,ORDER_CANCELLATION
+I want to stop my order from proceeding any further.,ORDER_CANCELLATION
+I need this order halted because I have flagged a potential fraud.,ORDER_CANCELLATION
+What security measures do you have to protect my personal data?,GENERAL_INQUIRY
+I want to report that the product coating is toxic according to its own label.,PRODUCT_ISSUE
+I want to know why the billing cycle changed without prior notice.,PAYMENT_ISSUE
+I want to know why my account cannot be verified.,ACCOUNT_ISSUE
+Can you tell me if your gift wrapping service is available for all items?,GENERAL_INQUIRY
+I want to escalate this to the courier company directly with your help.,DELIVERY_ISSUE
+I received a product with a stain on it.,PRODUCT_ISSUE
+I want to cancel this order because a mandatory add-on was not disclosed.,ORDER_CANCELLATION
+My order never reached the local delivery hub.,DELIVERY_ISSUE
+Has my parcel left the warehouse yet?,ORDER_STATUS
+I need help because I cannot change the mobile number on my account.,ACCOUNT_ISSUE
+I want to dispute a payment that I did not authorise.,PAYMENT_ISSUE
+Do you have any programmes for verified businesses to get volume pricing?,GENERAL_INQUIRY
+My refund is being blocked because the account is flagged.,REFUND_REQUEST
+I need help locating a package that shows as delivered but is nowhere to be found.,DELIVERY_ISSUE
+I ordered for express delivery but the status still says processing.,ORDER_STATUS
+My product started making a loud noise after the first use.,PRODUCT_ISSUE
+How do I report a fake listing or fraudulent seller?,GENERAL_INQUIRY
+I need a refund because I was double-enrolled in a subscription.,REFUND_REQUEST
+I want to know when the double charge will be reversed.,PAYMENT_ISSUE
+I want to report a product that cannot be assembled as per the instructions.,PRODUCT_ISSUE
+I want to know if your support team can process exchanges directly.,GENERAL_INQUIRY
+I want to terminate this purchase because I ordered the wrong variant.,ORDER_CANCELLATION
+I need help because my account profile image is showing someone else's photo.,ACCOUNT_ISSUE
+I want to know the cancellation policy before I proceed.,ORDER_CANCELLATION
+I want to report a product that is not UV resistant as listed.,PRODUCT_ISSUE
+I want to know if the item in my order is still in stock.,ORDER_STATUS
+I need clarification on what partially shipped means for my order.,ORDER_STATUS
+I want to request a refund for a defective digital download.,REFUND_REQUEST
+I want to know why the payment was split into two separate charges.,PAYMENT_ISSUE
+My device runs at half the speed mentioned in the specification.,PRODUCT_ISSUE
+My parcel is being held due to an incorrect sender address.,DELIVERY_ISSUE
+I need help because my account has an incorrect primary email that I cannot change.,ACCOUNT_ISSUE
+The motor inside the product started making grinding sounds immediately.,PRODUCT_ISSUE
+I want to call off this purchase because I am not satisfied with the terms.,ORDER_CANCELLATION
+The seal on the box was broken when it arrived.,DELIVERY_ISSUE
+I want to change the security pin for my account.,ACCOUNT_ISSUE
+I want to know if my order has been combined with another.,ORDER_STATUS
+The item cracked along the edge the moment I lifted it.,PRODUCT_ISSUE
+The product is a different version than what is shown on the product page.,PRODUCT_ISSUE
+I want to add a family member to my account.,ACCOUNT_ISSUE
+I cannot change my account to a different region.,ACCOUNT_ISSUE
+The delivery driver did not wait for me to come to the door.,DELIVERY_ISSUE
+I want to know why my account keeps getting flagged for security review.,ACCOUNT_ISSUE
+I need to recover an account that was linked to a device I no longer own.,ACCOUNT_ISSUE
+I cannot download my invoice PDF.,PAYMENT_ISSUE
+I want to understand why the status says shipped but tracking shows nothing.,ORDER_STATUS
+My delivery was dropped at an unmanned post box in the rain.,DELIVERY_ISSUE
+The item I received does not include the promised free upgrade.,PRODUCT_ISSUE
+I cannot see any movement in my order for the past 72 hours.,ORDER_STATUS
+I want to know if there is an alternative payment method I can use.,PAYMENT_ISSUE
+I need to know why the payment confirmation arrived before I confirmed the order.,PAYMENT_ISSUE
+I need to cancel an order because I am going on holiday.,ORDER_CANCELLATION
+I want to know why my premium account still shows ads.,ACCOUNT_ISSUE
+I want to know when to expect a delivery notification for my order.,ORDER_STATUS
+I want an update on my order placed last Tuesday.,ORDER_STATUS
+My parcel arrived damaged.,DELIVERY_ISSUE
+I need a refund for a digital download that did not work.,REFUND_REQUEST
+Can you tell me if products that require assembly come with tools?,GENERAL_INQUIRY
+My delivery has been delayed multiple times with no clear reason.,DELIVERY_ISSUE
+I want to understand your policy on products that are listed at the wrong price.,GENERAL_INQUIRY
+Could you give me a live update on my pending delivery?,ORDER_STATUS
+I want to report a product that failed within the specified warranty period.,PRODUCT_ISSUE
+My order confirmation says processing but it has been two days.,ORDER_STATUS
+Do you offer installation services for products that require setup?,GENERAL_INQUIRY
+I want to report that my account has an incorrect company name linked to it.,ACCOUNT_ISSUE
+What is the best way to compare two similar products on your platform?,GENERAL_INQUIRY
+I tried three different cards and all of them are being declined.,PAYMENT_ISSUE
+I am getting conflicting information from the courier and your team about my delivery.,DELIVERY_ISSUE
+I want my money back for the item that was never delivered.,REFUND_REQUEST
+I cannot link my loyalty card to my account.,ACCOUNT_ISSUE
+I need to know if I can still access my purchase history after account deletion.,ACCOUNT_ISSUE
+I need help recovering my username.,ACCOUNT_ISSUE
+I want to cancel this order because the return policy does not suit me.,ORDER_CANCELLATION
+I want to know the terms for claiming warranty on a product bought as a gift.,GENERAL_INQUIRY
+I want to cancel within 30 minutes of placing the order.,ORDER_CANCELLATION
+I sent the item back two weeks ago and the refund is still pending.,REFUND_REQUEST
+I want to report a product that failed the safety test included in its own manual.,PRODUCT_ISSUE
+I want to know if I can reroute my delivery to a different address.,DELIVERY_ISSUE
+My item arrived with a large stain on the front.,PRODUCT_ISSUE
+My delivery has been pending for three weeks with no resolution.,DELIVERY_ISSUE
+I want to report a charge that appeared on a card I have not used in months.,PAYMENT_ISSUE
+The courier left the package at the wrong address.,DELIVERY_ISSUE
+I see a charge for a product I never purchased.,PAYMENT_ISSUE
+My order keeps bouncing between statuses and I just want it cancelled.,ORDER_CANCELLATION
+Can you tell me if there is a way to contact a specific department directly?,GENERAL_INQUIRY
+I want to understand how to leave feedback for a support agent.,GENERAL_INQUIRY
+My bank deducted more than the amount shown at checkout.,PAYMENT_ISSUE
+I want to know why the birthday entered in my account is different from what I set.,ACCOUNT_ISSUE
+I cannot access the invoice history in my account.,ACCOUNT_ISSUE
+I want to know why the billing amount keeps changing.,PAYMENT_ISSUE
+I want to know if I can view my account from multiple devices simultaneously.,ACCOUNT_ISSUE
+I want to know if there is a way to get a faster shipping upgrade on my order.,ORDER_STATUS
+I want confirmation that my order contents have not changed.,ORDER_STATUS
+I want to report that the product screws are stripped and cannot be tightened.,PRODUCT_ISSUE
+Do you have a referral bonus for introducing new customers?,GENERAL_INQUIRY
+I want to know if I can get a refund for a pre-owned item that was misrepresented.,REFUND_REQUEST
+I cannot see my referral link in my account anymore.,ACCOUNT_ISSUE
+Can you explain the difference between a repair and an exchange?,GENERAL_INQUIRY
+"I do not want to wait for this item anymore, please stop the order.",ORDER_CANCELLATION
+I want to request a refund because the product was recalled after I purchased it.,REFUND_REQUEST
+The price I was charged does not match the amount shown at checkout.,PAYMENT_ISSUE
+My refund was denied but the reason given does not apply to my situation.,REFUND_REQUEST
+The package is showing as returned to sender but I never refused it.,DELIVERY_ISSUE
+My order receipt shows a different delivery date than the product page.,ORDER_STATUS
+My package never arrived but I was told it was delivered.,DELIVERY_ISSUE
+I want to cancel and try a different product instead.,ORDER_CANCELLATION
+I cannot determine from the tracking page whether my order is local or still overseas.,ORDER_STATUS
+The installation was not possible because a part is missing.,PRODUCT_ISSUE
+I want to withdraw from this transaction before the goods leave the warehouse.,ORDER_CANCELLATION
+How can I contact customer support directly?,GENERAL_INQUIRY
+The tracking stopped updating after the package left the origin warehouse.,DELIVERY_ISSUE
+I want to cancel this order that was placed during a session I was not aware of.,ORDER_CANCELLATION
+My account does not reflect a recent name change.,ACCOUNT_ISSUE
+I want to know why the courier returned my parcel after one failed attempt.,DELIVERY_ISSUE
+Please process a refund for the item I returned last week.,REFUND_REQUEST
+My account shows my subscription is active but I cannot access the features.,ACCOUNT_ISSUE
+I want a refund but I am no longer in possession of the original payment card.,REFUND_REQUEST
+My package appears to be at a sorting facility and has been there for two days.,ORDER_STATUS
+My delivery has been scheduled three times and failed each time.,ORDER_STATUS
+I was told to pick up from a parcel locker but was not given the code.,DELIVERY_ISSUE
+I need a payment waiver because the item was never delivered.,PAYMENT_ISSUE
+I received a product with a visibly repaired crack that was painted over.,PRODUCT_ISSUE
+I want to know if my package is insured since it arrived broken.,DELIVERY_ISSUE
+My promotional discount was not applied to the final payment.,PAYMENT_ISSUE
+I want to know why my saved payment method was removed from my account.,ACCOUNT_ISSUE
+I want to know if you have a programme for first responders or healthcare workers.,GENERAL_INQUIRY
+I want to report that the product seals do not create an airtight closure as promised.,PRODUCT_ISSUE
+I want to know what currencies your platform accepts.,GENERAL_INQUIRY
+I need an update because my order contains a time-sensitive item.,ORDER_STATUS
+My item smells strongly of chemicals even after multiple washes.,PRODUCT_ISSUE
+My refund was flagged as a duplicate request even though the first one was never processed.,REFUND_REQUEST
+My promotional refund never showed up in my wallet.,REFUND_REQUEST
+I want to know why my account was downgraded without my approval.,ACCOUNT_ISSUE
+My account profile picture cannot be updated.,ACCOUNT_ISSUE
+I want to cancel this order because a free version of the product exists.,ORDER_CANCELLATION
+I never got an alert that my delivery was on its way today.,DELIVERY_ISSUE
+Please cancel the order that was placed with an expired card.,ORDER_CANCELLATION
+Can you tell me the current status of my order?,ORDER_STATUS
+Can you tell me exactly where my parcel is right now?,ORDER_STATUS
+I want to call off the order that was flagged for address verification.,ORDER_CANCELLATION
+I want to understand your policy on purchasing for someone who is under 18.,GENERAL_INQUIRY
+I cannot see my saved payment methods in the account settings.,ACCOUNT_ISSUE
+I received a product with a loose component that rattles inside.,PRODUCT_ISSUE
+I cannot attach the product components because the holes are misaligned.,PRODUCT_ISSUE
+I want to report a product whose tamper-evident seal was already broken.,PRODUCT_ISSUE
+My refund was incorrectly processed as a gift card top-up instead of cash.,REFUND_REQUEST
+I want to request a refund for an overpayment that occurred during checkout.,REFUND_REQUEST
+I need this order halted as soon as possible.,ORDER_CANCELLATION
+My delivery was lost and I want to open a formal claim.,DELIVERY_ISSUE
+I want to know why my account does not let me edit the billing name.,ACCOUNT_ISSUE
+I cannot apply my gift card during checkout.,PAYMENT_ISSUE
+I want to know why my payment amount increased at the final confirmation step.,PAYMENT_ISSUE
+I need to know if my order was included in a delayed shipment batch.,ORDER_STATUS
+I want to report that the product's power cable is too short by half a metre.,PRODUCT_ISSUE
+I need a fresh delivery attempt booked for tomorrow.,DELIVERY_ISSUE
+I want to know if there is a way to set a purchase limit on my account.,GENERAL_INQUIRY
+I want to call off this order because I have changed my buying decision entirely.,ORDER_CANCELLATION
+I want to report that the product dimensions in the listing are exaggerated.,PRODUCT_ISSUE
+I want a refund for an order that was placed during a website error.,REFUND_REQUEST
+I would like to discontinue my order that was placed two hours ago.,ORDER_CANCELLATION
+My account is not receiving email alerts even with notifications enabled.,ACCOUNT_ISSUE
+I want to know why the courier did not follow my delivery instructions.,DELIVERY_ISSUE
+I need to know why my account shows purchases from before I even signed up.,ACCOUNT_ISSUE
+My product weighs noticeably less than the specified weight.,PRODUCT_ISSUE
+I need a refund for a subscription I want to cancel.,REFUND_REQUEST
+I need to cancel an order because the size chart was inaccurate.,ORDER_CANCELLATION
+My bank says the merchant is unknown and I cannot proceed with payment.,PAYMENT_ISSUE
+My payment keeps being flagged as a potential duplicate even though it is not.,PAYMENT_ISSUE
+I cannot get the product to turn on.,PRODUCT_ISSUE
+My refund was classified as a store credit without my agreement.,REFUND_REQUEST
+I want to know when the next delivery attempt will be made.,DELIVERY_ISSUE
+I want to understand why my account was down-tiered without notice.,ACCOUNT_ISSUE
+I want to cancel my entire basket.,ORDER_CANCELLATION
+I placed the order while the app was glitching and want to cancel.,ORDER_CANCELLATION
+I want to know if there is a way to monitor the driver in real time.,DELIVERY_ISSUE
+I need to know if my refund request has been assigned to an agent.,REFUND_REQUEST
+I need a refund because I was charged a hidden fee not shown at checkout.,REFUND_REQUEST
+I want to know why my parcel was sent back without a delivery attempt.,DELIVERY_ISSUE
+Do you have support available in my local language?,GENERAL_INQUIRY
+I want to claim compensation for a delivery that was three weeks late.,DELIVERY_ISSUE
+My payment was deducted but I received an error page instead of a confirmation.,PAYMENT_ISSUE
+I need a refund because I was charged the wrong price.,REFUND_REQUEST
+I want to report that the billing email address is wrong on my invoice.,PAYMENT_ISSUE
+I want to report that the product clasp is defective and will not lock.,PRODUCT_ISSUE
+I want to know if I need to return the item to get a refund.,REFUND_REQUEST
+I want to know if there is a demo available before I buy a software product.,GENERAL_INQUIRY
+Do you offer any service for corporate gifting with branding?,GENERAL_INQUIRY
+I want to report that the product lining is coming off.,PRODUCT_ISSUE
+I want to know if I can opt out of all marketing communications from within my account.,ACCOUNT_ISSUE
+The product seal was broken and the contents were exposed.,PRODUCT_ISSUE
+My delivery estimate went from two days to three weeks so I want to cancel.,ORDER_CANCELLATION
+What are your sustainability practices?,GENERAL_INQUIRY
+I want to know why my account does not allow more than one saved card.,ACCOUNT_ISSUE
+I want written confirmation that my account has no outstanding charges.,PAYMENT_ISSUE
+I want to put a stop to my order that is currently being packed.,ORDER_CANCELLATION
+I want to cancel and reorder with the correct address.,ORDER_CANCELLATION
+What is included in your free tier versus your paid plan?,GENERAL_INQUIRY
+My parcel arrived but it was addressed to me with an incorrect surname.,DELIVERY_ISSUE
+My product is missing the carrying case that was shown in the product images.,PRODUCT_ISSUE
+I want to know if my order passed the quality check stage.,ORDER_STATUS
+I want to understand why my bank is showing a different amount than your invoice.,PAYMENT_ISSUE
+Can I request a tax invoice for a business purchase?,GENERAL_INQUIRY
+My loyalty points were deducted for a payment but the payment still failed.,PAYMENT_ISSUE
+My order shows as returned but I never received it in the first place.,ORDER_STATUS
+My product's protective coating is uneven and flaking.,PRODUCT_ISSUE
+The cable that came with the product is too short and unusable.,PRODUCT_ISSUE
+I want to know why my account does not have an order import option.,ACCOUNT_ISSUE
+My payment failed but I was sent an order confirmation anyway.,PAYMENT_ISSUE
+I cancelled before the billing cycle ended but was still charged for the next month.,PAYMENT_ISSUE
+My account dashboard shows no purchase history even though I have made many orders.,ACCOUNT_ISSUE
+What is taking so long with my order?,ORDER_STATUS
+Can I request a copy of my purchase history?,GENERAL_INQUIRY
+I changed my mind and would like to cancel my purchase.,ORDER_CANCELLATION
+I want to report that my parcel was left at a neighbour who I do not know.,DELIVERY_ISSUE
+The hinge on the product is bent and cannot be straightened.,PRODUCT_ISSUE
+My account balance does not match my transaction history.,ACCOUNT_ISSUE
+I need to end this order because I realised it is not compatible with my setup.,ORDER_CANCELLATION
+My item arrived with the wrong language firmware installed.,PRODUCT_ISSUE
+I need a formal payment receipt for my annual tax filing.,PAYMENT_ISSUE
+I cannot access the premium features I paid for in my account.,ACCOUNT_ISSUE
+I want to stop the order processing and get a full credit to my account.,ORDER_CANCELLATION
+What are the terms and conditions for using your promotional codes?,GENERAL_INQUIRY
+My package got lost between the warehouse and my address.,DELIVERY_ISSUE
+My return was delivered to your warehouse yesterday and I want my money back today.,REFUND_REQUEST
+I want to report that the product has a sharp edge that caused a minor injury.,PRODUCT_ISSUE
+My saved addresses were deleted after the app updated.,ACCOUNT_ISSUE
+I need to request a refund for an accidental in-app purchase.,REFUND_REQUEST
+The protective film was glued to the product and ruined the surface when removed.,PRODUCT_ISSUE
+My account is blocked because of an overdue invoice that I already paid.,ACCOUNT_ISSUE
+I want to know why the courier cancelled my delivery without telling me.,DELIVERY_ISSUE
+Can I request product samples before buying?,GENERAL_INQUIRY
+I need help accessing my account history from before it was migrated.,ACCOUNT_ISSUE
+I want to cancel my order that is still pending verification.,ORDER_CANCELLATION
+Do you have terms that change for seasonal promotions?,GENERAL_INQUIRY
+I realised the size I ordered is wrong and I want to cancel immediately.,ORDER_CANCELLATION
+I need to know how long my account data is retained after deletion.,ACCOUNT_ISSUE
+I cannot see my digital gift cards in my account.,ACCOUNT_ISSUE
+I need to cancel this order because the subscription is being paused.,ORDER_CANCELLATION
+The product listing said it was waterproof but it clearly is not.,PRODUCT_ISSUE
+I need to cancel an order that was submitted during a flash sale by mistake.,ORDER_CANCELLATION
+I see a message that says your order is being prepared but it has been three days.,ORDER_STATUS
+I ordered a bundle but the components are not compatible with each other.,PRODUCT_ISSUE
+My account keeps showing a different language than what I set.,ACCOUNT_ISSUE
+I want to call off this order because I no longer have a use for the item.,ORDER_CANCELLATION
+My refund was processed to an account I no longer use.,REFUND_REQUEST
+I want to know the merchant descriptor that appears on bank statements.,PAYMENT_ISSUE
+Can I donate my loyalty points to charity?,GENERAL_INQUIRY
+Do you have a priority support lane for premium members?,GENERAL_INQUIRY
+I want to unlock my account after too many failed login attempts.,ACCOUNT_ISSUE
+One side of the product is significantly heavier than the other.,PRODUCT_ISSUE
+I had to wait an extra four days because the courier missed the delivery window.,DELIVERY_ISSUE
+I ordered yesterday and the status has not changed from confirmed.,ORDER_STATUS
+What is the process for redeeming a gift card?,GENERAL_INQUIRY
+My order status changed to out for delivery but nothing arrived.,ORDER_STATUS
+How can I find out about upcoming sales or promotions?,GENERAL_INQUIRY
+My fragile items arrived with visible damage because of poor packaging during delivery.,DELIVERY_ISSUE
+I need help because my payment was retried automatically without my consent.,PAYMENT_ISSUE
+My account profile does not display my correct date of purchase history.,ACCOUNT_ISSUE
+I want a refund for a bundle where one item was missing.,REFUND_REQUEST
+I need to arrange a Saturday delivery because I am never home on weekdays.,DELIVERY_ISSUE
+I want to request a goodwill refund for the inconvenience caused.,REFUND_REQUEST
+My device was delivered with a cracked back panel.,PRODUCT_ISSUE
+I need a full refund including the original shipping cost.,REFUND_REQUEST
+I want to cancel within the free cancellation window.,ORDER_CANCELLATION
+I want to report a payment processed on a date I cannot account for.,PAYMENT_ISSUE
+I am checking whether my order has been packed yet.,ORDER_STATUS
+What are the shipping options available for oversized items?,GENERAL_INQUIRY
+I want to report that the checkout total changed between adding to cart and payment.,PAYMENT_ISSUE
+I want to cancel and use a gift card for the repurchase.,ORDER_CANCELLATION
+My order was given to a third-party courier but I cannot find tracking on their site.,ORDER_STATUS
+My refund was held due to an identity check that has already been completed.,REFUND_REQUEST
+I entered the OTP but the payment still failed.,PAYMENT_ISSUE
+My tracking number is not working on the courier website.,ORDER_STATUS
+My account notifications are arriving with significant delay.,ACCOUNT_ISSUE
+I cannot find any shipping notification for my recent order.,ORDER_STATUS
+I want to know if there is any note on my order regarding a delay.,ORDER_STATUS
+Can I request a human agent at any time?,GENERAL_INQUIRY
+My transfer was sent to the wrong account number by mistake.,PAYMENT_ISSUE
+Please process my refund immediately so I can repurchase the correct item.,REFUND_REQUEST
+My building has a secure mailroom but the courier did not use it.,DELIVERY_ISSUE
+The lock on the product broke on the first day.,PRODUCT_ISSUE
+The courier says they cannot find my address which is a registered location.,DELIVERY_ISSUE
+The latch on the product broke when I first tried to open it.,PRODUCT_ISSUE
+How do I know if my purchase is covered under the buyer protection policy?,GENERAL_INQUIRY
+I cannot remove an old credit card from my saved payment methods.,ACCOUNT_ISSUE
+I want a refund for the premium plan I accidentally purchased.,REFUND_REQUEST
+I need to know why the subscription feature is disabled on my account.,ACCOUNT_ISSUE
+The product dimensions are different from what was advertised.,PRODUCT_ISSUE
+I cannot access my account because the security question answer is not accepted.,ACCOUNT_ISSUE
+I returned the item and I am still waiting for the refund.,REFUND_REQUEST
+I want to report a product that has a sharp burr on the edge.,PRODUCT_ISSUE
+What is the difference between your basic and premium membership?,GENERAL_INQUIRY
+My delivery was confirmed as successful but I was not home and no slip was left.,DELIVERY_ISSUE
+I want to know if there is a way to recover my saved wishlist after account reset.,ACCOUNT_ISSUE
+I want to report that the payment confirmation SMS contained wrong order details.,PAYMENT_ISSUE
+I need a duplicate receipt for tax purposes.,PAYMENT_ISSUE
+Do you offer any subscription plans for small businesses?,GENERAL_INQUIRY
+I received a product without the activation card I need to set it up.,PRODUCT_ISSUE
+My parcel was handed over to a third-party collection point without my agreement.,DELIVERY_ISSUE
+How do I leave a product review?,GENERAL_INQUIRY
+The item was returned to sender before I even had a chance to collect it.,DELIVERY_ISSUE
+My delivery was split into two parts but only one arrived.,DELIVERY_ISSUE
+I want to prevent the fulfilment of this order.,ORDER_CANCELLATION
+The assembly instructions for the product are missing.,PRODUCT_ISSUE
+My refund has been in processing for over 30 days.,REFUND_REQUEST
+The product stopped working after two days.,PRODUCT_ISSUE
+I need to know if the failed payment fee will be charged to me.,PAYMENT_ISSUE
+Can you tell me more about your loyalty rewards scheme?,GENERAL_INQUIRY
+I need to know if the email associated with my account can be hidden from sellers.,ACCOUNT_ISSUE
+My order shows three different estimated dates and I am confused.,ORDER_STATUS
+I placed an order by mistake and need it cancelled.,ORDER_CANCELLATION
+I want to know if the refund process differs for items purchased on promotion.,REFUND_REQUEST
+Do you offer any accessibility accommodations on your platform?,GENERAL_INQUIRY
+Can I purchase a product as a gift for someone else?,GENERAL_INQUIRY
+I want a refund and I do not want it in the form of store credits.,REFUND_REQUEST
+Do you offer an auto-renew option for frequently purchased items?,GENERAL_INQUIRY
+I want to exit from this purchase while there is still time.,ORDER_CANCELLATION
+What is the turnaround time for responding to a support email?,GENERAL_INQUIRY
+I need a re-delivery scheduled because the first attempt failed.,DELIVERY_ISSUE
+I am trying to find out if my order will arrive before the weekend.,ORDER_STATUS
+The reflective surface on the item is peeling.,PRODUCT_ISSUE
+I want to know if there are any pending charges on my account.,PAYMENT_ISSUE
+I want to know why my payment failed even though my bank approved it.,PAYMENT_ISSUE
+I want to know if there is a way to verify my payment before it is processed.,PAYMENT_ISSUE
+Can you tell me if there are geographic restrictions on any promotions?,GENERAL_INQUIRY
+I need to know if the refund will reverse any cashback I received.,REFUND_REQUEST
+My order was confirmed but no one has contacted me about delivery.,ORDER_STATUS
+I need a refund for an accidental upgrade on my subscription.,REFUND_REQUEST
+My account profile is showing incorrect personal information.,ACCOUNT_ISSUE
+Can I still cancel my order since it has not shipped yet?,ORDER_CANCELLATION
+I need a refund for a defective item that the seller refuses to replace.,REFUND_REQUEST
+The item I received is not sterile even though it is listed as such.,PRODUCT_ISSUE
+The item was scheduled for Saturday delivery but arrived on Wednesday when I was not home.,DELIVERY_ISSUE
+My order status has been stuck on pending for days.,ORDER_STATUS
+Please return the payment to my original payment method.,REFUND_REQUEST
+I want to cancel and get a full refund to my original payment method.,ORDER_CANCELLATION
+I want to understand why my refund amount is less than what I paid.,REFUND_REQUEST
+I need my delivery rescheduled because I was out of town unexpectedly.,DELIVERY_ISSUE
+I ordered two separate items and only one was in the box.,DELIVERY_ISSUE
+I cannot access my account.,ACCOUNT_ISSUE
+Could you let me know the expected delivery window for my order?,ORDER_STATUS
+I want a written confirmation that my order has been cancelled.,ORDER_CANCELLATION
+My account keeps asking me to complete a profile that is already complete.,ACCOUNT_ISSUE
+I need to know why the system shows a payment due even after I paid.,PAYMENT_ISSUE
+My order shows as partially delivered but I received nothing.,ORDER_STATUS
+I need to know if the pending charge will be released if I cancel now.,PAYMENT_ISSUE
+I received a product that visually looks like a knockoff.,PRODUCT_ISSUE
+I want to know why my delivery was split across different companies.,DELIVERY_ISSUE
+I need to terminate this order due to a supplier error on the listing.,ORDER_CANCELLATION
+Do you offer an educational discount for schools and universities?,GENERAL_INQUIRY
+I want to cancel the order I just placed.,ORDER_CANCELLATION
+I want to understand how your subscription cancellation process works.,GENERAL_INQUIRY
+I want to exit my current order because it no longer fits my needs.,ORDER_CANCELLATION
+I need to report a suspicious login attempt on my account.,ACCOUNT_ISSUE
+My delivery is two weeks overdue and I have no explanation from the courier.,DELIVERY_ISSUE
+I need to know why my account is showing me as a new member despite years of history.,ACCOUNT_ISSUE
+I want to split my account into personal and business profiles.,ACCOUNT_ISSUE
+I need to end my order immediately because I have found a supplier locally.,ORDER_CANCELLATION
+I want to know why the payment method saved in my profile is not working.,PAYMENT_ISSUE
+I want to report that the product mounting hardware is incompatible with standard fittings.,PRODUCT_ISSUE
+I am not able to view the final payment amount before confirming.,PAYMENT_ISSUE
+What information is included in the product specification sheet?,GENERAL_INQUIRY
+I am getting a 3D Secure error when trying to pay.,PAYMENT_ISSUE
+I need this order stopped because I do not want two of the same item.,ORDER_CANCELLATION
+I want to know how to close my account.,ACCOUNT_ISSUE
+The item I received has a large dent on one side.,PRODUCT_ISSUE
+I ordered to a business address but the courier only delivers to residential areas.,DELIVERY_ISSUE
+I would like to know the current stage of my order.,ORDER_STATUS
+I want a refund for a product that failed within the warranty period.,REFUND_REQUEST
+My payment keeps failing at the last step of checkout.,PAYMENT_ISSUE
+I need a timeline from order placed to delivery for my package.,ORDER_STATUS
+I am unable to get through to the courier company and need your help.,DELIVERY_ISSUE
+My account was transferred to a different region without my knowledge.,ACCOUNT_ISSUE
+I need a formal delivery timeline commitment for a business purchase.,ORDER_STATUS
+I keep getting automated replies about my refund but no actual resolution.,REFUND_REQUEST
+The product requires a subscription to function which was not disclosed.,PRODUCT_ISSUE
+My payment was deducted twice in the same minute.,PAYMENT_ISSUE
+I need to know if there is a way to pay partially now and the rest later.,PAYMENT_ISSUE
+Please tell me the reason my refund request was declined.,REFUND_REQUEST
+The product requires a tool to open but no tool was included.,PRODUCT_ISSUE
+I want to request a refund because the product was not safe to use.,REFUND_REQUEST
+I want to report a product that is not compliant with regional safety standards.,PRODUCT_ISSUE
+I cannot view my order on the website anymore after logging in.,ORDER_STATUS
+I want to report a product that has an outdated certification.,PRODUCT_ISSUE
+I want to report that my account may have been hacked.,ACCOUNT_ISSUE
+My delivery window closed two days ago and nothing arrived.,ORDER_STATUS
+I need a refund because the installation service I paid for never showed up.,REFUND_REQUEST
+The delivery window on my order keeps changing every day.,ORDER_STATUS
+I want to report that I was charged after clicking cancel on the payment page.,PAYMENT_ISSUE
+I need a refund for a double charge on my credit card.,REFUND_REQUEST
+I want to know the exact delivery point where my parcel was left.,DELIVERY_ISSUE
+My bank says the transaction was approved but your system shows failed.,PAYMENT_ISSUE
+The status has not updated since the order was confirmed four days ago.,ORDER_STATUS
+My product is missing the mount bracket that was advertised.,PRODUCT_ISSUE
+Do I need to create an account to track my order?,GENERAL_INQUIRY
+My device camera does not work in any mode.,PRODUCT_ISSUE
+Do you offer free returns on all orders?,GENERAL_INQUIRY
+I need to know if my recent order is still active or has been cancelled.,ORDER_STATUS
+I need to know who to contact to arrange a re-delivery.,DELIVERY_ISSUE
+The app keeps logging me out automatically.,ACCOUNT_ISSUE
+I want to understand the payment gateway your platform uses.,PAYMENT_ISSUE
+My order was confirmed but never moved to the shipped stage.,ORDER_STATUS

@@ -1,0 +1,14 @@
+NexTalk – Customer Support Intelligence
+Training Summary
+==================================================
+train_samples            : 1589
+test_samples             : 398
+vocabulary_size          : 2846
+ngram_range              : [1, 2]
+max_features             : 15000
+lr_C                     : 5.0
+lr_solver                : lbfgs
+lr_max_iter              : 2000
+lr_class_weight          : balanced
+training_time_s          : 0.2007
+test_accuracy            : 0.924623
